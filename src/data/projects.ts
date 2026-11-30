@@ -123,7 +123,7 @@ export const projects: Project[] = [
       ]
     }
   },
-  {
+  /*{
     id: "networking-laboratory",
     title: "Networking Laboratory",
     category: {
@@ -179,5 +179,5 @@ export const projects: Project[] = [
         "/images/projects/network-lab.jpg"
       ]
     }
-  }
+  }*/
 ];

@@ -27,7 +27,7 @@ export const Button: React.FC<ButtonProps> = ({
   disabled,
   ...rest
 }) => {
-  const baseStyles = "inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#142B4A] disabled:opacity-50 disabled:pointer-events-none cursor-pointer";
+  const baseStyles = "inline-flex items-center justify-center font-medium transition-all duration-200 rounded-lg whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#3B82F6] disabled:opacity-50 disabled:pointer-events-none cursor-pointer";
 
   const sizeStyles = {
     sm: "text-xs px-3 py-1.5 gap-1.5",
@@ -36,12 +36,12 @@ export const Button: React.FC<ButtonProps> = ({
   };
 
   const variantStyles = {
-    // Primary: Midnight Navy (#142B4A) with Steel Blue hover (#496783)
-    primary: "bg-[#142B4A] text-white hover:bg-[#496783] shadow-sm active:scale-[0.99]",
-    // Secondary: White or transparent background with subtle border and Midnight Navy text
-    secondary: "bg-white text-[#142B4A] border border-[#DCE3EC] hover:border-[#496783] hover:text-[#142B4A] hover:bg-[#F5F7FA] shadow-xs active:scale-[0.99]",
-    outline: "bg-transparent text-[#142B4A] border border-[#DCE3EC] hover:border-[#142B4A] hover:bg-[#DCE3EC]/30",
-    ghost: "bg-transparent text-[#66758A] hover:text-[#142B4A] hover:bg-[#DCE3EC]/40"
+    // Primary: Royal Blue (#2456A6) to Electric Blue (#3B82F6)
+    primary: "bg-[#2456A6] text-white hover:bg-[#3B82F6] shadow-sm hover:shadow-[0_0_15px_rgba(59,130,246,0.35)] active:scale-[0.99]",
+    // Secondary: Midnight Blue with border and cyan hover
+    secondary: "bg-[#142B4A]/80 text-[#DCE6F1] border border-[#2456A6]/60 hover:border-[#22D3EE] hover:text-white hover:bg-[#142B4A] shadow-xs active:scale-[0.99]",
+    outline: "bg-transparent text-[#22D3EE] border border-[#22D3EE]/50 hover:border-[#22D3EE] hover:bg-[#22D3EE]/10",
+    ghost: "bg-transparent text-[#DCE6F1] hover:text-white hover:bg-white/10"
   };
 
   const combinedClasses = `${baseStyles} ${sizeStyles[size]} ${variantStyles[variant]} ${className}`;

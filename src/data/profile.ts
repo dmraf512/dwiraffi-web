@@ -33,16 +33,16 @@ export const profile: Profile = {
   isOpenToWork: true,
   bio: {
     intro: {
-      en: "I'm Dwi Muhammad Raffi, an Informatics Engineering student at Universitas Muhammadiyah Surakarta.",
-      id: "Saya Dwi Muhammad Raffi, mahasiswa Teknik Informatika di Universitas Muhammadiyah Surakarta."
+      en: "I am Dwi Muhammad Raffi, an Informatics Engineering student at Universitas Muhammadiyah Surakarta,",
+      id: "Saya Dwi Muhammad Raffi, mahasiswa Teknik Informatika di Universitas Muhammadiyah Surakarta "
     },
     passion: {
-      en: "I'm passionate about exploring technology and developing practical solutions through software, networking, and data-driven approaches.",
-      id: "Saya memiliki minat mendalam dalam mengeksplorasi teknologi dan mengembangkan solusi aplikatif melalui perangkat lunak, sistem jaringan, serta analisis data."
+      en: "with an educational background in Computer and Network Engineering. I have a strong interest in information technology, particularly computer networking, cybersecurity, artificial intelligence, and software development.",
+      id: "dengan latar belakang pendidikan Teknik Komputer dan Jaringan. Saya memiliki ketertarikan pada bidang teknologi informasi, khususnya jaringan komputer, keamanan siber, kecerdasan buatan, dan pengembangan perangkat lunak."
     },
     learning: {
-      en: "I enjoy learning new technologies, experimenting with ideas, and turning concepts into meaningful projects.",
-      id: "Saya senang mempelajari teknologi terkini, bereksperimen dengan gagasan baru, dan mentransformasikan konsep menjadi karya yang bermanfaat."
+      en: "I enjoy exploring technology through self-directed learning, experimentation, and hands-on project development. By combining my foundational knowledge of networking and computing with advancements in modern technology, I continuously strive to expand my technical competencies and build practical, efficient, and impactful technological solutions.",
+      id: "Saya senang mengeksplorasi teknologi melalui pembelajaran mandiri, eksperimen, dan pengembangan proyek praktis. Dengan menggabungkan pemahaman fundamental jaringan dan komputasi dengan perkembangan teknologi modern, saya terus berupaya memperluas kompetensi serta membangun solusi teknologi yang aplikatif, efisien, dan bermanfaat."
     }
   }
 };

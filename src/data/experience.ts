@@ -14,35 +14,48 @@ export const experiences: Experience[] = [
   {
     id: "exp-1",
     position: {
-      en: "Network Engineering Intern",
-      id: "Magang Network Engineer"
+      en: "IT Support Intern",
+      id: "Magang IT Support"
     },
-    organization: "Example Technology Corp",
+    organization: "SMK Bhakti Persada",
     employmentType: {
       en: "Internship",
-      id: "Magang"
+      id: "Praktik Kerja Lapangan (PKL)"
     },
     location: {
-      en: "Surakarta, Indonesia",
-      id: "Surakarta, Indonesia"
+      en: "Bekasi, Indonesia",
+      id: "Bekasi, Indonesia"
     },
-    startDate: "2024",
-    endDate: "2024", // or null for "Present" / "Sekarang"
+    startDate: "202X",
+    endDate: "202X",
     description: {
-      en: "Assisted in managing network routing and hardware configurations.",
-      id: "Membantu konfigurasi routing jaringan dan pemeliharaan perangkat keras."
+      en: "Completed a four-month vocational internship supporting daily IT operations, including computer maintenance, network infrastructure, CCTV systems, and basic website management.",
+      id: "Menyelesaikan Praktik Kerja Lapangan selama empat bulan dengan mendukung operasional IT, meliputi pemeliharaan komputer, infrastruktur jaringan, sistem CCTV, dan pengelolaan dasar website."
     },
     responsibilities: {
       en: [
-        "Configured MikroTik routers and managed VLAN segmentation.",
-        "Monitored network traffic and conducted performance audits."
+        "Performed computer and laptop maintenance, hardware upgrades (RAM and SSD), and basic troubleshooting.",
+        "Assisted in LAN cable installation, RJ45 crimping, and Wi-Fi network configuration.",
+        "Supported CCTV installation and maintenance.",
+        "Assisted with basic school website maintenance and updates.",
+        "Provided technical support for daily IT operations."
       ],
       id: [
-        "Mengonfigurasi router MikroTik dan mengelola segmentasi VLAN.",
-        "Memantau lalu lintas jaringan dan melakukan audit kinerja."
+        "Melakukan pemeliharaan komputer dan laptop, peningkatan perangkat keras (RAM dan SSD), serta troubleshooting dasar.",
+        "Membantu instalasi kabel LAN, crimping RJ45, dan konfigurasi jaringan Wi-Fi.",
+        "Mendukung instalasi dan pemeliharaan CCTV.",
+        "Membantu pemeliharaan dan pembaruan dasar website sekolah.",
+        "Memberikan dukungan teknis untuk kebutuhan operasional IT sehari-hari."
       ]
     },
-    technologies: ["MikroTik", "VLAN", "Routing", "Wireshark"],
-    logo: "/images/organizations/tech-corp.png"
+    technologies: [
+      "Computer Hardware",
+      "LAN",
+      "Wi-Fi",
+      "RJ45",
+      "CCTV",
+      "IT Support"
+    ],
+    logo: "/images/organizations/bhakti-persada.png"
   }
 ];

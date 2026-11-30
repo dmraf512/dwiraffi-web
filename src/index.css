@@ -1,27 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #142B4A;
-  --color-secondary: #496783;
-  --color-accent: #5B91C5;
-  --color-background: #F5F7FA;
-  --color-surface: #FFFFFF;
-  --color-heading: #172334;
-  --color-body: #66758A;
-  --color-border: #DCE3EC;
-  --color-dark: #0E1B2B;
+  --color-deep-navy: #0B1628;
+  --color-midnight-blue: #142B4A;
+  --color-royal-blue: #2456A6;
+  --color-electric-blue: #3B82F6;
+  --color-electric-cyan: #22D3EE;
+  --color-cool-white: #F5F7FA;
+  --color-soft-blue-gray: #DCE6F1;
 }
 
 :root {
-  --color-primary: #142B4A;
-  --color-secondary: #496783;
-  --color-accent: #5B91C5;
-  --color-background: #F5F7FA;
-  --color-surface: #FFFFFF;
-  --color-heading: #172334;
-  --color-body: #66758A;
-  --color-border: #DCE3EC;
-  --color-dark: #0E1B2B;
+  --color-deep-navy: #0B1628;
+  --color-midnight-blue: #142B4A;
+  --color-royal-blue: #2456A6;
+  --color-electric-blue: #3B82F6;
+  --color-electric-cyan: #22D3EE;
+  --color-cool-white: #F5F7FA;
+  --color-soft-blue-gray: #DCE6F1;
 }
 
 @layer base {
@@ -33,12 +29,18 @@
   body {
     font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     overflow-x: hidden;
-    background-color: var(--color-background);
-    color: var(--color-body);
+    background-color: #0B1628;
+    color: #F5F7FA;
   }
 
   code, kbd, samp, pre {
     font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  /* Accessible visible keyboard focus */
+  :focus-visible {
+    outline: 2px solid #22D3EE;
+    outline-offset: 2px;
   }
 }
 
@@ -54,18 +56,19 @@
   }
 }
 
-/* Custom scrollbar styled with Midnight Blue palette */
+/* Custom scrollbar styled with deep navy & electric blue palette */
 ::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
 }
 ::-webkit-scrollbar-track {
-  background: #F5F7FA;
+  background: #0B1628;
 }
 ::-webkit-scrollbar-thumb {
-  background: #DCE3EC;
+  background: #142B4A;
+  border: 1px solid rgba(36, 86, 166, 0.4);
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #496783;
+  background: #2456A6;
 }

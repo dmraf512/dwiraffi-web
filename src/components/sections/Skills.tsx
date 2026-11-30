@@ -4,22 +4,24 @@ import { skillCategories } from '../../data/skills';
 import { resolveLocalized } from '../../lib/utils';
 import { SectionHeading } from '../ui/SectionHeading';
 import { ScrollReveal } from '../ui/ScrollReveal';
-import { Network, ShieldCheck, Cpu, Code2 } from 'lucide-react';
+import { Network, ShieldCheck, Cpu, Code2, Terminal } from 'lucide-react';
 
 export const Skills: React.FC = () => {
   const { language, t } = useLanguage();
 
   const getCategoryIcon = (id: string) => {
     switch (id) {
-      case 'networking':
-        return <Network className="w-5 h-5 text-[#142B4A]" />;
+      case 'networking-infra':
+        return <Network className="w-5 h-5 text-[#22D3EE]" />;
       case 'cybersecurity':
-        return <ShieldCheck className="w-5 h-5 text-[#142B4A]" />;
+        return <ShieldCheck className="w-5 h-5 text-[#22D3EE]" />;
+      case 'programming-dev':
+        return <Code2 className="w-5 h-5 text-[#22D3EE]" />;
       case 'ai-datascience':
-        return <Cpu className="w-5 h-5 text-[#142B4A]" />;
-      case 'development':
+        return <Cpu className="w-5 h-5 text-[#22D3EE]" />;
+      case 'tools-tech':
       default:
-        return <Code2 className="w-5 h-5 text-[#142B4A]" />;
+        return <Terminal className="w-5 h-5 text-[#22D3EE]" />;
     }
   };
 
@@ -27,55 +29,64 @@ export const Skills: React.FC = () => {
     <section
       id="skills"
       aria-label="Skills and Technical Competencies"
-      className="py-16 sm:py-24 border-t border-[#DCE3EC] max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"
+      className="w-full bg-gradient-to-b from-[#0B1628] via-[#0E1E3A] to-[#142B4A] py-20 sm:py-28 border-t border-[#142B4A] relative overflow-hidden"
     >
-      <ScrollReveal>
-        <SectionHeading
-          index="04"
-          title={t.skills.title}
-          subtitle={t.skills.subtitle}
-        />
+      {/* Background Radial Glow */}
+      <div
+        aria-hidden="true"
+        className="absolute top-1/2 right-1/4 w-80 h-80 rounded-full bg-[#22D3EE]/8 blur-3xl pointer-events-none"
+      />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {skillCategories.map((category, idx) => {
-            const categoryName = resolveLocalized(category.name, language);
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <ScrollReveal>
+          <SectionHeading
+            index="04"
+            title={t.skills.title}
+            subtitle={t.skills.subtitle}
+            dark={true}
+          />
 
-            return (
-              <ScrollReveal key={category.id} delay={idx * 0.08}>
-                <div className="bg-white rounded-xl border border-[#DCE3EC] p-6 sm:p-7 hover:border-[#496783] transition-all duration-200 shadow-xs hover:shadow-sm h-full flex flex-col justify-between">
-                  <div>
-                    <div className="flex items-center gap-3 mb-5">
-                      <div className="p-2.5 rounded-lg bg-[#F5F7FA] border border-[#DCE3EC] text-[#142B4A]">
-                        {getCategoryIcon(category.id)}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {skillCategories.map((category, idx) => {
+              const categoryName = resolveLocalized(category.name, language);
+
+              return (
+                <ScrollReveal key={category.id} delay={idx * 0.07}>
+                  <div className="bg-[#142B4A]/60 backdrop-blur-xs rounded-xl border border-[#2456A6]/40 p-6 hover:border-[#3B82F6] hover:shadow-[0_4px_24px_rgba(59,130,246,0.22)] transition-all duration-200 h-full flex flex-col justify-between group">
+                    <div>
+                      <div className="flex items-center gap-3 mb-5">
+                        <div className="p-2.5 rounded-lg bg-[#0B1628] border border-[#2456A6]/60 text-[#22D3EE] shadow-xs group-hover:scale-105 transition-transform duration-200">
+                          {getCategoryIcon(category.id)}
+                        </div>
+                        <div>
+                          <h3 className="text-base font-bold text-white tracking-tight">
+                            {categoryName}
+                          </h3>
+                          <span className="text-xs text-[#22D3EE] font-mono">
+                            {category.skills.length} {t.skills.competenciesLabel}
+                          </span>
+                        </div>
                       </div>
-                      <div>
-                        <h3 className="text-base sm:text-lg font-bold text-[#172334]">
-                          {categoryName}
-                        </h3>
-                        <span className="text-xs text-[#496783] font-mono">
-                          {category.skills.length} {t.skills.competenciesLabel}
-                        </span>
-                      </div>
-                    </div>
 
-                    {/* Skills unboxed tags with Midnight Blue styling */}
-                    <div className="flex flex-wrap gap-2">
-                      {category.skills.map((skill) => (
-                        <span
-                          key={skill}
-                          className="inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-medium bg-[#F5F7FA] text-[#142B4A] border border-[#DCE3EC] hover:border-[#496783] hover:bg-[#DCE3EC]/30 transition-all duration-150 font-mono"
-                        >
-                          {skill}
-                        </span>
-                      ))}
+                      {/* Clean Badges without Exaggerated Progress Bars */}
+                      <div className="flex flex-wrap gap-2">
+                        {category.skills.map((skill) => (
+                          <span
+                            key={skill}
+                            className="inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-medium bg-[#0B1628]/90 text-[#DCE6F1] border border-[#2456A6]/50 hover:border-[#22D3EE] hover:text-white hover:bg-[#2456A6]/40 transition-all duration-150 font-mono shadow-2xs"
+                          >
+                            {skill}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </div>
-                </div>
-              </ScrollReveal>
-            );
-          })}
-        </div>
-      </ScrollReveal>
+                </ScrollReveal>
+              );
+            })}
+          </div>
+        </ScrollReveal>
+      </div>
     </section>
   );
 };

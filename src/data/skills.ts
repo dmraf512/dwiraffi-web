@@ -2,23 +2,24 @@ import { SkillCategory } from '../types';
 
 /**
  * ============================================================================
- * SKILLS & INTERESTS
+ * SKILLS & TECHNICAL COMPETENCIES
  * ============================================================================
- * Categorized technical competencies based on verified academic and project areas.
- * Add, edit, or reorder skills easily within each category array.
+ * Organized into 5 distinct categories based on verified curriculum,
+ * project implementations, and professional certifications.
  */
 export const skillCategories: SkillCategory[] = [
   {
-    id: "networking",
+    id: "networking-infra",
     name: {
-      en: "Networking",
-      id: "Jaringan Komputer"
+      en: "Networking & Infrastructure",
+      id: "Jaringan & Infrastruktur"
     },
     skills: [
       "MikroTik",
       "Network Configuration",
-      "Routing",
-      "Network Troubleshooting"
+      "Routing & Switching",
+      "Network Troubleshooting",
+      "VLAN & Subnetting"
     ]
   },
   {
@@ -29,7 +30,24 @@ export const skillCategories: SkillCategory[] = [
     },
     skills: [
       "Network Security",
-      "Security Fundamentals"
+      "Security Fundamentals",
+      "Traffic Analysis",
+      "Firewall Filtering"
+    ]
+  },
+  {
+    id: "programming-dev",
+    name: {
+      en: "Programming & Development",
+      id: "Pemrograman & Pengembangan"
+    },
+    skills: [
+      "Kotlin",
+      "TypeScript",
+      "Python",
+      "React",
+      "Android Development",
+      "SQL"
     ]
   },
   {
@@ -39,22 +57,26 @@ export const skillCategories: SkillCategory[] = [
       id: "Kecerdasan Buatan & Sains Data"
     },
     skills: [
-      "Python",
       "Machine Learning",
+      "Deep Learning",
       "Data Analysis",
-      "Deep Learning"
+      "Python for AI",
+      "Neural Networks"
     ]
   },
   {
-    id: "development",
+    id: "tools-tech",
     name: {
-      en: "Development",
-      id: "Pengembangan Perangkat Lunak"
+      en: "Tools & Technologies",
+      id: "Peralatan & Teknologi"
     },
     skills: [
-      "React",
-      "TypeScript",
-      "SQL"
+      "Git & GitHub",
+      "Wireshark",
+      "PNETLab",
+      "VirtualBox",
+      "Vite",
+      "Tailwind CSS"
     ]
   }
 ];

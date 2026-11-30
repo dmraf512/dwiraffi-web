@@ -22,7 +22,7 @@ All personal information, experiences, education, projects, certifications, and 
 | **Achievements** | Honors, awards, and competitions | `src/data/achievements.ts` |
 | **Social Links** | LinkedIn, GitHub, email, Instagram | `src/data/social.ts` |
 | **Translations** | UI labels, buttons, navigation text | `src/data/translations.ts` |
-| **Theme & Colors** | Midnight Blue color palette tokens | `src/constants/theme.ts` |
+| **Theme & Colors** | Modern Tech palette tokens (Navy, Midnight, Royal, Electric Blue, Cyan) | `src/constants/theme.ts` |
 
 ---
 
@@ -298,10 +298,10 @@ Open `src/data/skills.ts`. Each category contains an array of skill strings:
 
 ```typescript
 {
-  id: "networking",
+  id: "networking-infra",
   name: {
-    en: "Networking",
-    id: "Jaringan Komputer"
+    en: "Networking & Infrastructure",
+    id: "Jaringan & Infrastruktur"
   },
   skills: [
     "MikroTik",

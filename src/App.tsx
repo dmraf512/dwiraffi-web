@@ -15,7 +15,7 @@ import { Footer } from './components/layout/Footer';
 export default function App() {
   return (
     <LanguageProvider>
-      <div className="min-h-screen flex flex-col bg-[#F5F7FA] text-[#172334]">
+      <div className="min-h-screen flex flex-col bg-[#0B1628] text-[#F5F7FA]">
         {/* Navigation Bar */}
         <Navbar />
 
