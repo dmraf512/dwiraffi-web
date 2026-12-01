@@ -1,55 +1,27 @@
-﻿import React from 'react';
+import React from 'react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { profile } from '../../data/profile';
 import { resolveLocalized } from '../../lib/utils';
 import { ScrollReveal } from '../ui/ScrollReveal';
+import { ArrowUpRight } from 'lucide-react';
 
 export const About: React.FC = () => {
   const { language, t } = useLanguage();
-
   const intro = resolveLocalized(profile.bio.intro, language);
   const passion = resolveLocalized(profile.bio.passion, language);
   const learning = resolveLocalized(profile.bio.learning, language);
-
   return (
-    <section
-      id="about"
-      aria-label="About Me"
-      className="w-full bg-paper py-10 sm:py-14 border-t border-line"
-    >
-      <div className="max-w-6xl mx-auto px-6 sm:px-8">
+    <section id="about" aria-label="About Me" className="section-editorial about-section">
+      <div className="section-shell">
         <ScrollReveal>
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
-            <div className="lg:col-span-4">
-              <span className="font-mono text-xs tracking-[0.18em] uppercase text-muted">
-                About
-              </span>
-
-              <h2 className="mt-5 font-serif text-4xl sm:text-5xl text-ink leading-tight">
-                {t.about.title}
-              </h2>
-
-              <p className="mt-5 text-sm sm:text-base text-muted leading-relaxed max-w-xs">
-                {t.about.subtitle}
-              </p>
-            </div>
-
-            <div className="lg:col-span-8 lg:pt-9">
-              <p className="text-xl sm:text-2xl lg:text-[28px] text-ink leading-relaxed tracking-tight">
-                {intro} {passion}
-              </p>
-
-              <div className="mt-9 pt-7 border-t border-line">
-                <p className="text-base sm:text-lg text-muted leading-[1.9] max-w-2xl">
-                  {learning}
-                </p>
-              </div>
-            </div>
+          <div className="section-eyebrow"><span>01 / THE PERSON</span><span>ABOUT ME</span></div>
+          <div className="about-layout">
+            <div className="about-heading"><p className="eyebrow-blue">A LITTLE INTRODUCTION</p><h2>{t.about.title}<i>.</i></h2><p className="about-subtitle">{t.about.subtitle}</p><a href="#contact" className="text-link">LET'S CONNECT <ArrowUpRight size={14}/></a></div>
+            <div className="about-body"><p className="about-lead">{intro} <span>{passion}</span></p><div className="about-footnote"><span className="about-asterisk">✳</span><p>{learning}</p></div></div>
           </div>
+          <div className="about-index-row"><span>01</span><span>NETWORKING & CYBERSECURITY</span><span>AI & DATA SCIENCE</span><span>SOFTWARE DEVELOPMENT</span></div>
         </ScrollReveal>
       </div>
     </section>
   );
 };
-
-

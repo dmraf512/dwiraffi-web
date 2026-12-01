@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { LanguageProvider } from './hooks/useLanguage';
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/sections/Hero';
@@ -11,11 +11,13 @@ import { Certifications } from './components/sections/Certifications';
 import { Achievements } from './components/sections/Achievements';
 import { Contact } from './components/sections/Contact';
 import { Footer } from './components/layout/Footer';
+import { PremiumEnhancements } from './components/ui/PremiumEnhancements';
 
 export default function App() {
   return (
     <LanguageProvider>
       <div className="min-h-screen flex flex-col bg-paper text-ink">
+        <PremiumEnhancements />
         <Navbar />
 
         <main className="flex-1">
