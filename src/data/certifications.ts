@@ -1,4 +1,4 @@
-import { Certification } from '../types';
+﻿import { Certification } from '../types';
 
 /**
  * ============================================================================
@@ -46,3 +46,4 @@ export const certifications: Certification[] = [
     }
   }
 ];
+

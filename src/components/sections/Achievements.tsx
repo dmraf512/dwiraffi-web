@@ -1,10 +1,8 @@
-import React from 'react';
+﻿import React from 'react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { achievements } from '../../data/achievements';
 import { resolveLocalized } from '../../lib/utils';
-import { SectionHeading } from '../ui/SectionHeading';
 import { ScrollReveal } from '../ui/ScrollReveal';
-import { Trophy, Calendar } from 'lucide-react';
 
 export const Achievements: React.FC = () => {
   const { language, t } = useLanguage();
@@ -17,65 +15,76 @@ export const Achievements: React.FC = () => {
     <section
       id="achievements"
       aria-label="Achievements & Honors"
-      className="w-full bg-gradient-to-b from-[#142B4A] via-[#0E1E3A] to-[#0B1628] py-20 sm:py-28 border-t border-[#142B4A] relative overflow-hidden"
+      className="w-full bg-[#F0EFEA] py-10 sm:py-14 border-t border-line"
     >
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto px-6 sm:px-8">
         <ScrollReveal>
-          <SectionHeading
-            index="07"
-            title={t.achievements.title}
-            subtitle={t.achievements.subtitle}
-            dark={true}
-          />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 mb-16">
+            <div className="lg:col-span-5">
+              <span className="font-mono text-xs tracking-[0.18em] uppercase text-muted">
+                Recognition
+              </span>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {achievements.map((item, idx) => {
-              const title = resolveLocalized(item.title, language);
-              const description = resolveLocalized(item.description, language);
+              <h2 className="mt-5 font-serif text-4xl sm:text-5xl text-ink leading-tight">
+                {t.achievements.title}
+              </h2>
+            </div>
 
-              return (
-                <ScrollReveal key={item.id} delay={idx * 0.1}>
-                  <div className="bg-[#142B4A]/60 backdrop-blur-xs rounded-xl border border-[#2456A6]/40 p-6 hover:border-[#22D3EE] transition-all duration-200 shadow-md hover:shadow-[0_4px_24px_rgba(34,211,238,0.2)] flex flex-col justify-between h-full">
-                    <div>
-                      <div className="flex items-center justify-between text-xs text-[#DCE6F1] mb-3">
-                        <div className="flex items-center gap-1.5 font-semibold text-[#22D3EE]">
-                          <Trophy className="w-4 h-4 text-[#22D3EE]" />
-                          <span>{item.organizer}</span>
-                        </div>
-                        <div className="flex items-center gap-1 font-mono text-[#DCE6F1]/80">
-                          <Calendar className="w-3.5 h-3.5 text-[#2456A6]" />
-                          <span>{item.date}</span>
-                        </div>
-                      </div>
-
-                      <h3 className="text-base sm:text-lg font-bold text-white mb-2 leading-snug">
-                        {title}
-                      </h3>
-
-                      <p className="text-sm text-[#DCE6F1]/90 leading-relaxed">
-                        {description}
-                      </p>
-                    </div>
-
-                    {item.proofUrl && (
-                      <div className="pt-4 mt-4 border-t border-[#2456A6]/40 text-xs">
-                        <a
-                          href={item.proofUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="font-medium text-[#22D3EE] hover:text-white hover:underline transition-colors"
-                        >
-                          {t.achievements.viewVerification}
-                        </a>
-                      </div>
-                    )}
-                  </div>
-                </ScrollReveal>
-              );
-            })}
+            <div className="lg:col-span-7 lg:pt-9">
+              <p className="text-base sm:text-lg text-muted leading-relaxed max-w-xl">
+                {t.achievements.subtitle}
+              </p>
+            </div>
           </div>
         </ScrollReveal>
+
+        <div className="border-t border-[#D5D5CE]">
+          {achievements.map((item, index) => {
+            const title = resolveLocalized(item.title, language);
+            const description = resolveLocalized(item.description, language);
+
+            return (
+              <ScrollReveal key={item.id} delay={index * 0.06}>
+                <article className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 py-8 sm:py-10 border-b border-[#D5D5CE]">
+                  <div className="lg:col-span-3">
+                    <span className="font-mono text-xs text-muted">
+                      {item.date}
+                    </span>
+
+                    <p className="mt-2 text-xs text-[#3157C8] font-medium">
+                      {item.organizer}
+                    </p>
+                  </div>
+
+                  <div className="lg:col-span-9">
+                    <h3 className="text-lg sm:text-xl font-semibold text-ink tracking-tight">
+                      {title}
+                    </h3>
+
+                    <p className="mt-3 text-sm sm:text-base text-muted leading-relaxed max-w-2xl">
+                      {description}
+                    </p>
+
+                    {item.proofUrl && (
+                      <a
+                        href={item.proofUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 mt-5 text-xs font-semibold text-[#3157C8] hover:text-ink transition-colors"
+                      >
+                        {t.achievements.viewVerification}
+                        <span aria-hidden="true">↗</span>
+                      </a>
+                    )}
+                  </div>
+                </article>
+              </ScrollReveal>
+            );
+          })}
+        </div>
       </div>
     </section>
   );
 };
+
+

@@ -1,13 +1,5 @@
-import { Profile } from '../types';
+﻿import { Profile } from '../types';
 
-/**
- * ============================================================================
- * PROFILE INFORMATION
- * ============================================================================
- * Edit your basic personal information, headlines, location, and biography here.
- * Profile photo should be placed in `public/images/profile.jpg`.
- * Your CV file should be placed in `public/cv/resume.pdf`.
- */
 export const profile: Profile = {
   name: "Dwi Muhammad Raffi",
   nickname: "Dwi Raffi",
@@ -16,12 +8,12 @@ export const profile: Profile = {
     id: "Mahasiswa Teknik Informatika"
   },
   headline: {
-    en: "Exploring technology, building solutions, and continuously learning.",
-    id: "Mengeksplorasi teknologi, membangun solusi, dan terus belajar berkelanjutan."
+    en: "Informatics Engineering Student | Networking & Cybersecurity Enthusiast",
+    id: "Mahasiswa Teknik Informatika | Peminat Networking & Cybersecurity"
   },
   supportingDescription: {
-    en: "An Informatics Engineering student interested in networking, cybersecurity, artificial intelligence, and data science.",
-    id: "Mahasiswa Teknik Informatika yang tertarik pada bidang jaringan komputer, keamanan siber, kecerdasan buatan, dan sains data."
+    en: "Focused on computer networking and cybersecurity, with additional interests in artificial intelligence, data science, and software development.",
+    id: "Berfokus pada jaringan komputer dan keamanan siber, dengan ketertarikan tambahan pada kecerdasan buatan, sains data, dan pengembangan perangkat lunak."
   },
   location: {
     en: "Surakarta, Indonesia",
@@ -33,16 +25,16 @@ export const profile: Profile = {
   isOpenToWork: true,
   bio: {
     intro: {
-      en: "I am Dwi Muhammad Raffi, an Informatics Engineering student at Universitas Muhammadiyah Surakarta,",
-      id: "Saya Dwi Muhammad Raffi, mahasiswa Teknik Informatika di Universitas Muhammadiyah Surakarta "
+      en: "I am an Informatics Engineering student at Universitas Muhammadiyah Surakarta with a background in Computer and Network Engineering.",
+      id: "Saya mahasiswa Teknik Informatika di Universitas Muhammadiyah Surakarta dengan latar belakang pendidikan Teknik Komputer dan Jaringan."
     },
     passion: {
-      en: "with an educational background in Computer and Network Engineering. I have a strong interest in information technology, particularly computer networking, cybersecurity, artificial intelligence, and software development.",
-      id: "dengan latar belakang pendidikan Teknik Komputer dan Jaringan. Saya memiliki ketertarikan pada bidang teknologi informasi, khususnya jaringan komputer, keamanan siber, kecerdasan buatan, dan pengembangan perangkat lunak."
+      en: "My primary interests are computer networking and cybersecurity. I also explore artificial intelligence, data science, and software development to broaden my technical knowledge.",
+      id: "Minat utama saya adalah jaringan komputer dan keamanan siber. Saya juga mempelajari kecerdasan buatan, sains data, dan pengembangan perangkat lunak untuk memperluas pengetahuan teknis."
     },
     learning: {
-      en: "I enjoy exploring technology through self-directed learning, experimentation, and hands-on project development. By combining my foundational knowledge of networking and computing with advancements in modern technology, I continuously strive to expand my technical competencies and build practical, efficient, and impactful technological solutions.",
-      id: "Saya senang mengeksplorasi teknologi melalui pembelajaran mandiri, eksperimen, dan pengembangan proyek praktis. Dengan menggabungkan pemahaman fundamental jaringan dan komputasi dengan perkembangan teknologi modern, saya terus berupaya memperluas kompetensi serta membangun solusi teknologi yang aplikatif, efisien, dan bermanfaat."
+      en: "I develop my skills through independent learning, hands-on experimentation, and practical projects. I enjoy understanding how technologies work and applying that knowledge to build useful solutions.",
+      id: "Saya mengembangkan kemampuan melalui pembelajaran mandiri, eksperimen langsung, dan proyek praktis. Saya senang memahami cara kerja teknologi dan menerapkan pengetahuan tersebut untuk membangun solusi yang bermanfaat."
     }
   }
 };

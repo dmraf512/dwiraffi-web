@@ -70,3 +70,4 @@ test('filterProjects correctly returns all or filtered subset', () => {
   assert.equal(filterProjects(sampleProjects, 'android', 'en')[0].id, 'p1');
   assert.equal(filterProjects(sampleProjects, 'web', 'en').length, 1);
 });
+

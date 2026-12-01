@@ -1,120 +1,144 @@
-import React from 'react';
+﻿import React from 'react';
+import { motion, useReducedMotion } from 'motion/react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { experiences } from '../../data/experience';
 import { resolveLocalized, resolveLocalizedList, formatTimelineSpan } from '../../lib/utils';
-import { SectionHeading } from '../ui/SectionHeading';
 import { ScrollReveal } from '../ui/ScrollReveal';
-import { Briefcase, Calendar, MapPin } from 'lucide-react';
 
 export const Experience: React.FC = () => {
   const { language, t } = useLanguage();
+  const reduceMotion = useReducedMotion();
 
   return (
     <section
       id="experience"
       aria-label="Experience History"
-      className="w-full bg-gradient-to-b from-[#0B1628] via-[#0E1E3A] to-[#142B4A] py-20 sm:py-28 border-t border-[#142B4A] relative overflow-hidden"
+      className="w-full bg-dark text-white py-14 sm:py-20 border-t border-white/10"
     >
-      {/* Background Radial Glow */}
-      <div
-        aria-hidden="true"
-        className="absolute top-1/3 left-1/4 w-80 h-80 rounded-full bg-[#3B82F6]/10 blur-3xl pointer-events-none"
-      />
-
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto px-6 sm:px-8">
         <ScrollReveal>
-          <SectionHeading
-            index="02"
-            title={t.experience.title}
-            subtitle={t.experience.subtitle}
-            dark={true}
-          />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 mb-12 sm:mb-16">
+            <div className="lg:col-span-5">
+              <span className="font-mono text-xs tracking-[0.18em] uppercase text-white/45">
+                Professional Journey
+              </span>
 
-          {experiences.length === 0 ? (
-            <div className="bg-[#142B4A]/60 backdrop-blur-xs rounded-xl border border-[#2456A6]/40 p-8 sm:p-12 text-center max-w-2xl mx-auto shadow-md">
-              <div className="w-12 h-12 rounded-full bg-[#0B1628] border border-[#2456A6]/60 flex items-center justify-center mx-auto mb-4 text-[#22D3EE]">
-                <Briefcase className="w-5 h-5 stroke-1" />
-              </div>
-              <h3 className="text-lg font-semibold text-white mb-2">
+              <h2 className="mt-4 font-serif text-4xl sm:text-5xl leading-tight">
+                {t.experience.title}
+              </h2>
+            </div>
+
+            <div className="lg:col-span-7 lg:pt-8">
+              <p className="text-base sm:text-lg text-white/55 leading-relaxed max-w-xl">
+                {t.experience.subtitle}
+              </p>
+            </div>
+          </div>
+        </ScrollReveal>
+
+        {experiences.length === 0 ? (
+          <ScrollReveal>
+            <div className="border-t border-white/15 py-10">
+              <h3 className="text-xl font-medium text-white">
                 {t.experience.emptyTitle}
               </h3>
-              <p className="text-sm text-[#DCE6F1]/80 leading-relaxed max-w-md mx-auto">
+              <p className="mt-3 text-sm text-white/55 leading-relaxed max-w-lg">
                 {t.experience.emptyDescription}
               </p>
             </div>
-          ) : (
-            <div className="space-y-8 relative before:absolute before:inset-0 before:left-3 sm:before:left-4 before:w-px before:bg-[#2456A6]/50">
-              {experiences.map((exp, index) => {
-                const position = resolveLocalized(exp.position, language);
-                const employmentType = resolveLocalized(exp.employmentType, language);
-                const location = resolveLocalized(exp.location, language);
-                const description = resolveLocalized(exp.description, language);
-                const responsibilities = resolveLocalizedList(exp.responsibilities, language);
-                const dateSpan = formatTimelineSpan(exp.startDate, exp.endDate, t.experience.present);
+          </ScrollReveal>
+        ) : (
+          <div className="border-t border-white/15">
+            {experiences.map((exp, index) => {
+              const position = resolveLocalized(exp.position, language);
+              const employmentType = resolveLocalized(exp.employmentType, language);
+              const location = resolveLocalized(exp.location, language);
+              const description = resolveLocalized(exp.description, language);
+              const responsibilities = resolveLocalizedList(exp.responsibilities, language);
+              const dateSpan = formatTimelineSpan(
+                exp.startDate,
+                exp.endDate,
+                t.experience.present
+              );
 
-                return (
-                  <ScrollReveal key={exp.id} delay={index * 0.1}>
-                    <div className="relative pl-8 sm:pl-10 group">
-                      {/* Timeline Node with Electric Cyan accent */}
-                      <div className="absolute left-1.5 sm:left-2.5 top-2.5 w-3.5 h-3.5 rounded-full bg-[#0B1628] border-2 border-[#22D3EE] -translate-x-1/2 group-hover:scale-125 transition-transform duration-200 shadow-[0_0_8px_rgba(34,211,238,0.5)]" />
-
-                      <div className="bg-[#142B4A]/60 backdrop-blur-xs rounded-xl border border-[#2456A6]/40 p-6 sm:p-7 hover:border-[#3B82F6] transition-all duration-200 shadow-md hover:shadow-[0_4px_24px_rgba(36,86,166,0.3)]">
-                        <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
-                          <h3 className="text-lg font-bold text-white">
-                            {position}
-                          </h3>
-                          <div className="flex items-center gap-1.5 text-xs text-[#22D3EE] font-mono">
-                            <Calendar className="w-3.5 h-3.5" />
-                            <span>{dateSpan}</span>
-                          </div>
-                        </div>
-
-                        <div className="flex flex-wrap items-center gap-2 text-xs text-[#DCE6F1] mb-4">
-                          <span className="font-semibold text-[#22D3EE]">{exp.organization}</span>
-                          <span aria-hidden="true" className="text-[#2456A6]">·</span>
-                          <span>{employmentType}</span>
-                          <span aria-hidden="true" className="text-[#2456A6]">·</span>
-                          <span className="inline-flex items-center gap-1">
-                            <MapPin className="w-3 h-3 text-[#22D3EE]" />
-                            <span>{location}</span>
-                          </span>
-                        </div>
-
-                        <p className="text-sm text-[#DCE6F1]/90 leading-relaxed mb-4">
-                          {description}
-                        </p>
-
-                        {responsibilities.length > 0 && (
-                          <ul className="space-y-1.5 mb-4 text-xs text-[#DCE6F1]">
-                            {responsibilities.map((resp, i) => (
-                              <li key={i} className="flex items-start gap-2">
-                                <span className="text-[#22D3EE] mt-0.5">•</span>
-                                <span>{resp}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        )}
-
-                        {exp.technologies.length > 0 && (
-                          <div className="flex flex-wrap gap-1.5 pt-3 border-t border-[#2456A6]/40">
-                            {exp.technologies.map((tech) => (
-                              <span
-                                key={tech}
-                                className="text-[11px] text-[#DCE6F1] bg-[#0B1628]/80 border border-[#2456A6]/60 px-2.5 py-1 rounded font-mono"
-                              >
-                                {tech}
-                              </span>
-                            ))}
-                          </div>
-                        )}
+              return (
+                <ScrollReveal key={exp.id} delay={index * 0.08}>
+                  <motion.article
+                    whileHover={reduceMotion ? undefined : { y: -2 }}
+                    transition={{ duration: 0.25 }}
+                    className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 py-8 sm:py-9 border-b border-white/15"
+                  >
+                    <div className="lg:col-span-3 lg:pt-1">
+                      <div className="flex items-center gap-3">
+                        <span className="font-mono text-[10px] tracking-wider text-[#9CAFE8]">
+                          0{index + 1}
+                        </span>
+                        <span className="font-mono text-xs text-white/50">
+                          {dateSpan}
+                        </span>
                       </div>
                     </div>
-                  </ScrollReveal>
-                );
-              })}
-            </div>
-          )}
-        </ScrollReveal>
+
+                    <div className="lg:col-span-9 relative border-l border-white/15 pl-6 sm:pl-8">
+                      <span className="absolute -left-[5px] top-1.5 w-[9px] h-[9px] rounded-full bg-accent ring-4 ring-dark" />
+
+                      <h3 className="text-xl sm:text-2xl font-semibold tracking-tight text-white">
+                        {position}
+                      </h3>
+
+                      <div className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-sm text-white/50">
+                        <span className="text-[#9CAFE8] font-medium">
+                          {exp.organization}
+                        </span>
+                        <span aria-hidden="true">/</span>
+                        <span>{employmentType}</span>
+                        {location && (
+                          <>
+                            <span aria-hidden="true">/</span>
+                            <span>{location}</span>
+                          </>
+                        )}
+                      </div>
+
+                      {description && (
+                        <p className="mt-4 text-sm sm:text-base text-white/65 leading-relaxed max-w-2xl">
+                          {description}
+                        </p>
+                      )}
+
+                      {responsibilities.length > 0 && (
+                        <ul className="mt-5 space-y-3 max-w-2xl">
+                          {responsibilities.map((resp, i) => (
+                            <li
+                              key={i}
+                              className="flex gap-3 text-sm text-white/65 leading-relaxed"
+                            >
+                              <span className="text-[#9CAFE8] shrink-0">—</span>
+                              <span>{resp}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+
+                      {exp.technologies.length > 0 && (
+                        <div className="mt-6 pt-5 border-t border-white/10 flex flex-wrap gap-2">
+                          {exp.technologies.map((tech) => (
+                            <span
+                              key={tech}
+                              className="font-mono text-[10px] sm:text-xs text-white/55 border border-white/15 px-3 py-1.5 hover:border-[#9CAFE8]/50 hover:text-white transition-colors duration-300"
+                            >
+                              {tech}
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  </motion.article>
+                </ScrollReveal>
+              );
+            })}
+          </div>
+        )}
       </div>
     </section>
   );

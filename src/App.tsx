@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { LanguageProvider } from './hooks/useLanguage';
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/sections/Hero';
@@ -15,11 +15,9 @@ import { Footer } from './components/layout/Footer';
 export default function App() {
   return (
     <LanguageProvider>
-      <div className="min-h-screen flex flex-col bg-[#0B1628] text-[#F5F7FA]">
-        {/* Navigation Bar */}
+      <div className="min-h-screen flex flex-col bg-paper text-ink">
         <Navbar />
 
-        {/* Main Content Sections */}
         <main className="flex-1">
           <Hero />
           <About />
@@ -32,9 +30,9 @@ export default function App() {
           <Contact />
         </main>
 
-        {/* Footer */}
         <Footer />
       </div>
     </LanguageProvider>
   );
 }
+

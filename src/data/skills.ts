@@ -1,4 +1,4 @@
-import { SkillCategory } from '../types';
+﻿import { SkillCategory } from '../types';
 
 /**
  * ============================================================================
@@ -80,3 +80,4 @@ export const skillCategories: SkillCategory[] = [
     ]
   }
 ];
+

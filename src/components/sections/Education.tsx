@@ -1,106 +1,116 @@
-import React from 'react';
+﻿import React from 'react';
+import { motion, useReducedMotion } from 'motion/react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { educationList } from '../../data/education';
 import { resolveLocalized, resolveLocalizedList, formatTimelineSpan } from '../../lib/utils';
-import { SectionHeading } from '../ui/SectionHeading';
 import { ScrollReveal } from '../ui/ScrollReveal';
-import { GraduationCap, MapPin, Calendar, CheckCircle2 } from 'lucide-react';
 
 export const Education: React.FC = () => {
   const { language, t } = useLanguage();
+  const reduceMotion = useReducedMotion();
 
   return (
     <section
       id="education"
       aria-label="Education History"
-      className="w-full bg-gradient-to-b from-[#F5F7FA] via-[#EDF3FA] to-[#DCE6F1]/50 py-20 sm:py-28 border-t border-[#2456A6]/20 relative overflow-hidden"
+      className="w-full bg-paper py-14 sm:py-20 border-t border-line"
     >
-      {/* Background Decorative Accent */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 pointer-events-none opacity-[0.03]"
-        style={{
-          backgroundImage: `radial-gradient(#2456A6 1px, transparent 1px)`,
-          backgroundSize: '24px 24px'
-        }}
-      />
-
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto px-6 sm:px-8">
         <ScrollReveal>
-          <SectionHeading
-            index="03"
-            title={t.education.title}
-            subtitle={t.education.subtitle}
-            dark={false}
-          />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 mb-12 sm:mb-16">
+            <div className="lg:col-span-5">
+              <span className="font-mono text-xs tracking-[0.18em] uppercase text-muted">
+                Background
+              </span>
 
-          <div className="space-y-6">
-            {educationList.map((edu, idx) => {
-              const degree = resolveLocalized(edu.degree, language);
-              const major = resolveLocalized(edu.major, language);
-              const location = resolveLocalized(edu.location, language);
-              const description = resolveLocalized(edu.description, language);
-              const achievements = resolveLocalizedList(edu.achievements, language);
-              const timeSpan = formatTimelineSpan(edu.startYear, edu.endYear, t.education.present);
+              <h2 className="mt-4 font-serif text-4xl sm:text-5xl text-ink leading-tight">
+                {t.education.title}
+              </h2>
+            </div>
 
-              return (
-                <ScrollReveal key={edu.id} delay={idx * 0.1}>
-                  <div className="bg-white rounded-xl border border-[#DCE6F1] hover:border-[#2456A6] p-6 sm:p-8 transition-all duration-200 shadow-xs hover:shadow-md">
-                    <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-4 border-b border-[#DCE6F1]">
-                      <div className="flex items-start gap-4">
-                        <div className="p-2.5 rounded-lg bg-[#F5F7FA] border border-[#DCE6F1] text-[#2456A6] shrink-0 mt-0.5">
-                          <GraduationCap className="w-5 h-5" />
-                        </div>
-                        <div>
-                          <h3 className="text-lg sm:text-xl font-bold text-[#0B1628]">
-                            {edu.institution}
-                          </h3>
-                          <p className="text-sm font-medium text-[#142B4A] mt-0.5">
-                            {degree} · <span className="text-[#2456A6] font-semibold">{major}</span>
-                          </p>
-                        </div>
-                      </div>
+            <div className="lg:col-span-7 lg:pt-8">
+              <p className="text-base sm:text-lg text-muted leading-relaxed max-w-xl">
+                {t.education.subtitle}
+              </p>
+            </div>
+          </div>
+        </ScrollReveal>
 
-                      <div className="flex flex-wrap sm:flex-col sm:items-end gap-2 sm:gap-1 text-xs text-[#496783] pl-12 sm:pl-0">
-                        {timeSpan && (
-                          <div className="flex items-center gap-1.5 font-mono">
-                            <Calendar className="w-3.5 h-3.5 text-[#2456A6]" />
-                            <span>{timeSpan}</span>
-                          </div>
-                        )}
-                        {location && (
-                          <div className="flex items-center gap-1.5">
-                            <MapPin className="w-3.5 h-3.5 text-[#3B82F6]" />
-                            <span>{location}</span>
-                          </div>
-                        )}
-                      </div>
+        <div className="border-t border-line">
+          {educationList.map((edu, idx) => {
+            const degree = resolveLocalized(edu.degree, language);
+            const major = resolveLocalized(edu.major, language);
+            const location = resolveLocalized(edu.location, language);
+            const description = resolveLocalized(edu.description, language);
+            const achievements = resolveLocalizedList(edu.achievements, language);
+            const timeSpan = formatTimelineSpan(
+              edu.startYear,
+              edu.endYear,
+              t.education.present
+            );
+
+            return (
+              <ScrollReveal key={edu.id} delay={idx * 0.08}>
+                <motion.article
+                  whileHover={reduceMotion ? undefined : { y: -2 }}
+                  transition={{ duration: 0.25 }}
+                  className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-10 py-8 sm:py-9 border-b border-line"
+                >
+                  <div className="lg:col-span-3 lg:pt-1">
+                    <div className="flex items-center gap-3">
+                      <span className="font-mono text-[10px] tracking-wider text-accent">
+                        0{idx + 1}
+                      </span>
+                      <span className="font-mono text-xs text-muted">
+                        {timeSpan}
+                      </span>
                     </div>
 
+                    {location && (
+                      <p className="mt-3 text-xs text-muted">
+                        {location}
+                      </p>
+                    )}
+                  </div>
+
+                  <div className="lg:col-span-9 relative border-l border-line pl-6 sm:pl-8">
+                    <span className="absolute -left-[5px] top-1.5 w-[9px] h-[9px] rounded-full bg-accent ring-4 ring-paper" />
+
+                    <h3 className="text-xl sm:text-2xl font-semibold tracking-tight text-ink">
+                      {edu.institution}
+                    </h3>
+
+                    <p className="mt-3 text-sm sm:text-base text-[#555650]">
+                      {degree}
+                      <span className="mx-2 text-[#A5A59D]">/</span>
+                      <span className="text-accent">{major}</span>
+                    </p>
+
                     {description && (
-                      <p className="text-sm text-[#496783] leading-relaxed mt-4">
+                      <p className="mt-4 text-sm sm:text-base text-muted leading-relaxed max-w-2xl">
                         {description}
                       </p>
                     )}
 
                     {achievements.length > 0 && (
-                      <div className="mt-4 pt-4 border-t border-[#DCE6F1]">
-                        <ul className="space-y-2">
-                          {achievements.map((item, i) => (
-                            <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#0B1628]">
-                              <CheckCircle2 className="w-4 h-4 text-[#2456A6] shrink-0 mt-0.5" />
-                              <span>{item}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
+                      <ul className="mt-5 space-y-3 max-w-2xl">
+                        {achievements.map((item, i) => (
+                          <li
+                            key={i}
+                            className="flex gap-3 text-sm text-[#555650] leading-relaxed"
+                          >
+                            <span className="text-accent shrink-0">—</span>
+                            <span>{item}</span>
+                          </li>
+                        ))}
+                      </ul>
                     )}
                   </div>
-                </ScrollReveal>
-              );
-            })}
-          </div>
-        </ScrollReveal>
+                </motion.article>
+              </ScrollReveal>
+            );
+          })}
+        </div>
       </div>
     </section>
   );

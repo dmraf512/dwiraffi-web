@@ -1,25 +1,17 @@
-import { Project } from '../types';
+﻿import { Project } from '../types';
 
-/**
- * ============================================================================
- * SELECTED PROJECTS
- * ============================================================================
- * Edit, add, or reorder software and technology projects here.
- * Set `featured: true` to spotlight priority projects.
- * Project images should be placed in `public/images/projects/`.
- */
 export const projects: Project[] = [
   {
     id: "velora",
     title: "VELORA",
     category: {
-      en: "Personal Finance Management",
-      id: "Manajemen Keuangan Pribadi"
+      en: "Personal Finance & Investment Management",
+      id: "Manajemen Keuangan & Investasi Pribadi"
     },
     platform: "Android App",
     shortDescription: {
-      en: "A personal finance management application designed to help users manage transactions, monitor investments, and track their financial position.",
-      id: "Aplikasi manajemen keuangan pribadi yang dirancang untuk membantu pengguna mengelola transaksi, memantau portofolio investasi, dan melacak posisi keuangan."
+      en: "A native Android application for managing daily finances, setting budgets, monitoring net worth, and tracking investment portfolios.",
+      id: "Aplikasi Android native untuk mengelola keuangan harian, mengatur anggaran, memantau kekayaan bersih, dan melacak portofolio investasi."
     },
     technologies: ["Kotlin", "Android", "Room Database"],
     status: {
@@ -27,39 +19,41 @@ export const projects: Project[] = [
       id: "Dalam Pengembangan Aktif"
     },
     thumbnail: "/images/projects/velora.jpg",
-    githubUrl: "https://github.com/dwiraffi", // Profile fallback or direct repository
-    demoUrl: undefined, // Optional live demo
+    githubUrl: "https://github.com/dmraf512/Velora",
+    demoUrl: undefined,
     featured: true,
     details: {
       overview: {
-        en: "VELORA is a native Android application built with modern Kotlin architecture to deliver a seamless, privacy-centric personal finance experience without cloud dependency.",
-        id: "VELORA adalah aplikasi Android native yang dibangun dengan arsitektur Kotlin modern untuk memberikan pengalaman pencatatan keuangan pribadi yang aman, mulus, dan menjaga privasi."
+        en: "VELORA is a personal finance application built for Android using Kotlin. It brings transaction tracking, budget management, net worth monitoring, and investment portfolio management into one unified experience.",
+        id: "VELORA adalah aplikasi manajemen keuangan pribadi berbasis Android yang dikembangkan menggunakan Kotlin. Aplikasi ini menggabungkan pencatatan transaksi, pengelolaan anggaran, pemantauan kekayaan bersih, dan pengelolaan portofolio investasi dalam satu pengalaman terpadu."
       },
       background: {
-        en: "Many individuals struggle to maintain consistent financial records due to bloated interfaces and invasive data collection in typical finance apps.",
-        id: "Banyak pengguna kesulitan menjaga konsistensi pencatatan finansial akibat antarmuka yang terlalu rumit dan kekhawatiran privasi data pada aplikasi komersial."
+        en: "Financial information is often scattered across different applications and records, making it difficult to understand overall financial health. VELORA aims to bring these records together in one accessible place.",
+        id: "Informasi keuangan sering tersebar di berbagai aplikasi dan catatan sehingga kondisi keuangan secara keseluruhan sulit dipantau. VELORA hadir untuk menyatukan pencatatan tersebut dalam satu tempat yang mudah diakses."
       },
       objectives: {
-        en: "To create an intuitive, offline-first mobile tool that provides transparent net worth tracking, intuitive expense categorizing, and budget limits.",
-        id: "Menciptakan alat seluler offline-first yang intuitif untuk pelacakan kekayaan bersih, kategorisasi pengeluaran, dan manajemen anggaran bulanan."
+        en: "To develop a practical financial management tool that helps users understand their cash flow, organize budgets, and monitor their assets and investments.",
+        id: "Mengembangkan alat pengelolaan keuangan yang praktis untuk membantu pengguna memahami arus kas, mengatur anggaran, serta memantau aset dan investasi."
       },
       features: {
         en: [
-          "Offline-first local storage powered by Android Room SQLite database.",
-          "Daily transaction categorization with income and expense balances.",
-          "Net worth and asset allocation visualization.",
-          "Clean, minimalist Material Design 3 interface with dark mode support."
+          "Income and expense recording with transaction categorization.",
+          "Budget management and personal financial overview.",
+          "Net worth monitoring across cash and investment assets.",
+          "Stock and mutual fund portfolio tracking.",
+          "Local data persistence using Android Room Database."
         ],
         id: [
-          "Penyimpanan lokal offline-first menggunakan database Android Room SQLite.",
-          "Kategorisasi transaksi harian dengan neraca pemasukan dan pengeluaran.",
-          "Visualisasi nilai kekayaan bersih dan alokasi aset.",
-          "Antarmuka Material Design 3 yang minimalis dan bersih dengan dukungan mode gelap."
+          "Pencatatan pemasukan dan pengeluaran berdasarkan kategori transaksi.",
+          "Pengelolaan anggaran dan ringkasan kondisi keuangan pribadi.",
+          "Pemantauan kekayaan bersih dari aset kas dan investasi.",
+          "Pelacakan portofolio saham dan reksa dana.",
+          "Penyimpanan data lokal menggunakan Android Room Database."
         ]
       },
       challenges: {
-        en: "Implementing efficient SQLite queries and reactive StateFlow streams for instant chart updates across large transaction histories.",
-        id: "Mengoptimalkan kueri SQLite dan aliran StateFlow reaktif agar grafik statistik diperbarui seketika tanpa latensi."
+        en: "Structuring financial data and database relationships while maintaining data consistency, handling schema migrations, and keeping the application maintainable as features evolve.",
+        id: "Menyusun struktur dan relasi data keuangan dengan menjaga konsistensi data, menangani migrasi skema database, serta memastikan aplikasi tetap mudah dikembangkan seiring bertambahnya fitur."
       },
       screenshots: [
         "/images/projects/velora.jpg"
@@ -80,8 +74,8 @@ export const projects: Project[] = [
     },
     technologies: ["React", "TypeScript", "Tailwind CSS", "Supabase", "Vite"],
     status: {
-      en: "Completed / Production Ready",
-      id: "Selesai / Siap Produksi"
+      en: "In Active Development",
+      id: "Dalam Pengembangan Aktif"
     },
     thumbnail: "/images/projects/keripik-bawang.jpg",
     githubUrl: "https://github.com/dwiraffi",
@@ -89,16 +83,16 @@ export const projects: Project[] = [
     featured: true,
     details: {
       overview: {
-        en: "A tailored web system replacing manual paper logs with an automated digital workflow for batch ordering, recipe raw material tracking, and fulfillment updates.",
-        id: "Sistem web khusus yang menggantikan pencatatan manual berbasis kertas dengan alur kerja digital untuk pesanan batch, pelacakan bahan baku, dan status pengiriman."
+        en: "A web-based management system developed to organize made-to-order business orders, monitor production progress, and simplify daily operational records.",
+        id: "Sistem manajemen berbasis web untuk mengorganisir pesanan made-to-order, memantau proses produksi, dan menyederhanakan pencatatan operasional harian."
       },
       background: {
         en: "Managing high seasonal demand manually resulted in occasional order mismatches and difficult inventory forecasting for the family food enterprise.",
         id: "Pengelolaan pesanan skala besar secara manual sering kali menimbulkan selisih pencatatan pesanan dan kesulitan dalam estimasi bahan baku."
       },
       objectives: {
-        en: "To provide real-time status tracking for customer orders, calculate raw material requirements per batch, and record daily production output.",
-        id: "Menyediakan pemantauan status pesanan pelanggan secara real-time, kalkulasi kebutuhan bahan baku per batch, dan pencatatan hasil produksi harian."
+        en: "To centralize order records, improve production visibility, and establish a foundation for recipe management and cost-of-goods-sold calculations.",
+        id: "Memusatkan pencatatan pesanan, meningkatkan visibilitas proses produksi, serta membangun fondasi untuk pengelolaan resep dan perhitungan harga pokok produksi."
       },
       features: {
         en: [
@@ -122,62 +116,6 @@ export const projects: Project[] = [
         "/images/projects/keripik-bawang.jpg"
       ]
     }
-  },
-  /*{
-    id: "networking-laboratory",
-    title: "Networking Laboratory",
-    category: {
-      en: "Networking & Virtualization",
-      id: "Jaringan Komputer & Virtualisasi"
-    },
-    platform: "Virtual Lab",
-    shortDescription: {
-      en: "A personal networking laboratory for experimenting with network configuration, routing, and connectivity using virtualized environments.",
-      id: "Laboratorium jaringan virtual pribadi untuk bereksperimen dengan konfigurasi jaringan, routing dinamis, dan konektivitas menggunakan lingkungan tervirtualisasi."
-    },
-    technologies: ["MikroTik CHR", "PNETLab", "VirtualBox"],
-    status: {
-      en: "Ongoing Experimentation",
-      id: "Eksperimen Berkelanjutan"
-    },
-    thumbnail: "/images/projects/network-lab.jpg",
-    githubUrl: "https://github.com/dwiraffi",
-    demoUrl: undefined,
-    featured: true,
-    details: {
-      overview: {
-        en: "An isolated simulation environment simulating realistic enterprise and campus network infrastructures, routing topologies, and security rules.",
-        id: "Lingkungan simulasi terisolasi yang mereplikasi infrastruktur jaringan kampus dan korporat, topologi routing bertingkat, serta kebijakan keamanan."
-      },
-      background: {
-        en: "Hands-on networking proficiency requires testing complex protocols, failover mechanisms, and security filtering without risk to physical hardware.",
-        id: "Penguasaan jaringan praktis membutuhkan ruang uji coba protokol kompleks, mekanisme redundansi, dan filter keamanan tanpa membebani perangkat fisik."
-      },
-      objectives: {
-        en: "To simulate multi-router configurations, test static and dynamic routing, configure firewall policies, and inspect packet flows with Wireshark.",
-        id: "Mensimulasikan topologi multi-router, menguji routing statis dan dinamis, mengonfigurasi aturan firewall, serta menganalisis lalu lintas paket dengan Wireshark."
-      },
-      features: {
-        en: [
-          "Multi-node topology with MikroTik Cloud Hosted Routers (CHR).",
-          "Inter-VLAN routing, DHCP server setups, and DNS caching.",
-          "Firewall filter rules, NAT address translation, and port forwarding.",
-          "Traffic capture and deep protocol inspection via Wireshark."
-        ],
-        id: [
-          "Topologi multi-node dengan MikroTik Cloud Hosted Router (CHR).",
-          "Routing antar-VLAN, konfigurasi server DHCP, dan DNS cache.",
-          "Aturan filter firewall, translasi alamat NAT, dan port forwarding.",
-          "Analisis paket mendalam dan pemantauan protokol menggunakan Wireshark."
-        ]
-      },
-      challenges: {
-        en: "Allocating CPU and RAM resources efficiently across multiple concurrent virtual router instances in PNETLab and VirtualBox.",
-        id: "Mengatur alokasi sumber daya CPU dan RAM secara efisien pada beberapa instance router virtual yang berjalan bersamaan di PNETLab dan VirtualBox."
-      },
-      screenshots: [
-        "/images/projects/network-lab.jpg"
-      ]
-    }
-  }*/
+  }
 ];
+

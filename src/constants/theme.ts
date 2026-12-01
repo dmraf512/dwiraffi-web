@@ -1,4 +1,4 @@
-/**
+﻿/**
  * ============================================================================
  * DESIGN THEME TOKENS: MODERN TECH PALETTE
  * ============================================================================
@@ -36,3 +36,4 @@ export const theme = {
 } as const;
 
 export type ThemeColors = typeof theme;
+

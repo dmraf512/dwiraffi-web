@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useLanguage } from '../../hooks/useLanguage';
 
 export const LanguageSwitcher: React.FC<{ className?: string }> = ({ className = '' }) => {
@@ -38,3 +38,4 @@ export const LanguageSwitcher: React.FC<{ className?: string }> = ({ className =
     </div>
   );
 };
+

@@ -1,4 +1,4 @@
-export type Language = 'en' | 'id';
+﻿export type Language = 'en' | 'id';
 
 export interface LocalizedString {
   en: string;
@@ -218,3 +218,4 @@ export interface Translations {
     indonesian: string;
   };
 }
+

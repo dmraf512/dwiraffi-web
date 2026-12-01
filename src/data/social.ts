@@ -1,4 +1,4 @@
-import { SocialLinks } from '../types';
+﻿import { SocialLinks } from '../types';
 
 /**
  * ============================================================================
@@ -13,3 +13,4 @@ export const socialLinks: SocialLinks = {
   github: "https://github.com/dmraf512",
   instagram: "https://www.instagram.com/md_raffii"
 };
+

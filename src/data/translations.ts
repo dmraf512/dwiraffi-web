@@ -1,4 +1,4 @@
-import { Translations } from '../types';
+﻿import { Translations } from '../types';
 
 /**
  * ============================================================================
@@ -80,7 +80,7 @@ export const translations: Record<'en' | 'id', Translations> = {
       organizedBy: "Organized by",
       emptyTitle: "Honors & Achievements",
       emptyDescription: "New achievements, paper presentations, and competition milestones will appear here.",
-      viewVerification: "View Verification →"
+      viewVerification: "View Verification â†’"
     },
     contact: {
       title: "Get in Touch",
@@ -180,7 +180,7 @@ export const translations: Record<'en' | 'id', Translations> = {
       organizedBy: "Penyelenggara",
       emptyTitle: "Prestasi & Rekognisi",
       emptyDescription: "Prestasi, publikasi karya, dan rekognisi kompetisi terbaru akan diperbarui di sini.",
-      viewVerification: "Lihat Verifikasi →"
+      viewVerification: "Lihat Verifikasi â†’"
     },
     contact: {
       title: "Hubungi Saya",
@@ -209,3 +209,4 @@ export const translations: Record<'en' | 'id', Translations> = {
     }
   }
 };
+

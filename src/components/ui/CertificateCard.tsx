@@ -1,8 +1,8 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { Certification, Language } from '../../types';
 import { resolveLocalized, copyToClipboard } from '../../lib/utils';
 import { useLanguage } from '../../hooks/useLanguage';
-import { Award, ExternalLink, Check, Copy } from 'lucide-react';
+import { ExternalLink, Check, Copy } from 'lucide-react';
 
 interface CertificateCardProps {
   certification: Certification;
@@ -18,71 +18,69 @@ export const CertificateCard: React.FC<CertificateCardProps> = ({
 
   const handleCopyId = async () => {
     if (!certification.credentialId) return;
+
     await copyToClipboard(certification.credentialId);
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
 
   return (
-    <div className="bg-[#142B4A]/60 backdrop-blur-xs rounded-xl border border-[#2456A6]/40 hover:border-[#22D3EE] p-6 flex flex-col justify-between transition-all duration-200 shadow-md hover:shadow-[0_4px_24px_rgba(34,211,238,0.2)] h-full">
-      <div>
-        {/* Organization & Year metadata */}
-        <div className="flex items-center justify-between text-xs text-[#DCE6F1] mb-3">
-          <div className="flex items-center gap-2">
-            <Award className="w-4 h-4 text-[#22D3EE]" />
-            <span className="font-semibold text-[#22D3EE]">{certification.issuer}</span>
-            {certification.issueDate && (
-              <>
-                <span aria-hidden="true" className="text-[#2456A6]">·</span>
-                <span className="font-mono text-[#DCE6F1]/80">{certification.issueDate}</span>
-              </>
-            )}
-          </div>
-        </div>
+    <article className="group grid grid-cols-1 lg:grid-cols-12 gap-2 lg:gap-8 py-3.5 sm:py-4 border-b border-line transition-colors duration-300 hover:border-accent/50">
+      <div className="lg:col-span-3">
+        <span className="text-xs sm:text-sm font-semibold text-accent">
+          {certification.issuer}
+        </span>
 
-        {/* Name */}
-        <h3 className="text-base sm:text-lg font-bold text-white mb-2 leading-snug">
+        {certification.issueDate && (
+          <p className="mt-1.5 font-mono text-[11px] text-muted">
+            {certification.issueDate}
+          </p>
+        )}
+      </div>
+
+      <div className="lg:col-span-9">
+        <h3 className="text-base sm:text-lg font-semibold text-ink tracking-tight transition-colors duration-300 group-hover:text-accent">
           {certification.name}
         </h3>
 
-        {/* Description */}
-        <p className="text-sm text-[#DCE6F1]/90 leading-relaxed mb-4">
+        <p className="mt-1.5 text-sm text-muted leading-relaxed max-w-2xl">
           {resolveLocalized(certification.description, lang)}
         </p>
-      </div>
 
-      <div className="pt-4 border-t border-[#2456A6]/40 flex flex-wrap items-center justify-between gap-3 text-xs">
-        {/* Credential ID */}
-        {certification.credentialId && (
-          <div className="flex items-center gap-1.5 text-[#22D3EE]">
-            <span className="font-mono text-[11px] bg-[#0B1628] px-2.5 py-1 rounded border border-[#2456A6]/60 text-[#22D3EE] shadow-2xs">
-              {certification.credentialId}
-            </span>
-            <button
-              type="button"
-              onClick={handleCopyId}
-              title={t.certifications.copyCredentialId}
-              aria-label={t.certifications.copyCredentialId}
-              className="p-1 hover:text-[#22D3EE] text-[#DCE6F1] transition-colors cursor-pointer"
-            >
-              {copied ? <Check className="w-3.5 h-3.5 text-[#22D3EE]" /> : <Copy className="w-3.5 h-3.5" />}
-            </button>
+        {(certification.credentialId || certification.verificationUrl) && (
+          <div className="mt-2 flex flex-wrap items-center gap-x-5 gap-y-2">
+            {certification.credentialId && (
+              <button
+                type="button"
+                onClick={handleCopyId}
+                title={t.certifications.copyCredentialId}
+                aria-label={t.certifications.copyCredentialId}
+                className="inline-flex items-center gap-2 text-[11px] font-mono text-muted hover:text-ink transition-colors cursor-pointer"
+              >
+                <span>ID: {certification.credentialId}</span>
+                {copied ? (
+                  <Check className="w-3.5 h-3.5 text-accent" />
+                ) : (
+                  <Copy className="w-3.5 h-3.5" />
+                )}
+              </button>
+            )}
+
+            {certification.verificationUrl && (
+              <a
+                href={certification.verificationUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold text-accent hover:text-ink transition-colors"
+              >
+                {t.certifications.verifyCredential}
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            )}
           </div>
         )}
-
-        {/* Verify Link */}
-        {certification.verificationUrl && (
-          <a
-            href={certification.verificationUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 font-semibold text-[#22D3EE] hover:text-white transition-colors ml-auto group"
-          >
-            <span>{t.certifications.verifyCredential}</span>
-            <ExternalLink className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-          </a>
-        )}
       </div>
-    </div>
+    </article>
   );
 };
+

@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 
 interface SectionHeadingProps {
   index?: string;
@@ -45,3 +45,4 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
     </div>
   );
 };
+

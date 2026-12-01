@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { profile } from '../../data/profile';
 import { socialLinks } from '../../data/social';
@@ -13,90 +13,75 @@ export const Footer: React.FC = () => {
 
   const currentYear = new Date().getFullYear();
 
+  const socials = [
+    { name: 'GitHub', url: socialLinks.github, icon: Github },
+    { name: 'LinkedIn', url: socialLinks.linkedin, icon: Linkedin },
+    { name: 'Instagram', url: socialLinks.instagram, icon: Instagram },
+    { name: 'Email', url: socialLinks.email ? `mailto:${socialLinks.email}` : undefined, icon: Mail },
+  ].filter((item) => item.url);
+
   return (
-    <footer className="border-t border-[#142B4A] bg-[#0B1628] py-12 relative overflow-hidden">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-[#142B4A]/80">
-          {/* Brand "DR" Monogram Only & Tagline */}
-          <div className="text-center md:text-left flex flex-col sm:flex-row sm:items-center gap-3">
+    <footer className="bg-dark text-white border-t border-white/10">
+      <div className="max-w-6xl mx-auto px-6 sm:px-8 py-10 sm:py-12">
+
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-8">
+
+          <div className="flex items-center gap-4">
             <a
-              href="#"
-              className="flex items-center group tracking-tight self-center sm:self-auto cursor-pointer focus-visible:outline-hidden"
+              href="#hero"
               aria-label={`${profile.name} home`}
+              className="w-12 h-12 shrink-0 rounded-full border border-white/25 flex items-center justify-center font-serif text-lg tracking-tight text-white hover:border-[#9CAFE8] hover:text-[#9CAFE8] hover:scale-105 transition-all duration-300"
             >
-              <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-[#142B4A] via-[#2456A6]/40 to-[#0B1628] border border-[#2456A6]/60 flex items-center justify-center text-white font-extrabold text-xs group-hover:border-[#22D3EE] group-hover:shadow-[0_0_12px_rgba(34,211,238,0.35)] transition-all">
-                DR
-              </div>
+              DR
             </a>
-            <span className="hidden sm:inline text-[#2456A6]" aria-hidden="true">·</span>
-            <p className="text-xs text-[#DCE6F1]/75">
-              {t.footer.tagline}
-            </p>
+
+            <div>
+              <p className="text-sm font-semibold tracking-wide text-white">
+                {profile.name}
+              </p>
+              <p className="mt-1 text-xs text-white/45">
+                {t.footer.tagline}
+              </p>
+            </div>
           </div>
 
-          {/* Social links */}
-          <div className="flex items-center gap-3 text-[#DCE6F1]">
-            {socialLinks.github && (
+          <div className="flex flex-wrap items-center gap-5 sm:gap-6">
+            {socials.map(({ name, url, icon: Icon }) => (
               <a
-                href={socialLinks.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-                className="p-2 text-[#DCE6F1] hover:text-[#22D3EE] hover:bg-[#142B4A] rounded-lg transition-all duration-150 active:scale-95"
+                key={name}
+                href={url}
+                target={name === 'Email' ? undefined : '_blank'}
+                rel={name === 'Email' ? undefined : 'noopener noreferrer'}
+                aria-label={name}
+                className="text-white/50 hover:text-[#9CAFE8] transition-colors duration-200"
               >
-                <Github className="w-4 h-4" />
+                <Icon className="w-[18px] h-[18px]" />
               </a>
-            )}
-            {socialLinks.linkedin && (
-              <a
-                href={socialLinks.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                className="p-2 text-[#DCE6F1] hover:text-[#22D3EE] hover:bg-[#142B4A] rounded-lg transition-all duration-150 active:scale-95"
-              >
-                <Linkedin className="w-4 h-4" />
-              </a>
-            )}
-            {socialLinks.instagram && (
-              <a
-                href={socialLinks.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-                className="p-2 text-[#DCE6F1] hover:text-[#22D3EE] hover:bg-[#142B4A] rounded-lg transition-all duration-150 active:scale-95"
-              >
-                <Instagram className="w-4 h-4" />
-              </a>
-            )}
-            {socialLinks.email && (
-              <a
-                href={`mailto:${socialLinks.email}`}
-                aria-label="Email"
-                className="p-2 text-[#DCE6F1] hover:text-[#22D3EE] hover:bg-[#142B4A] rounded-lg transition-all duration-150 active:scale-95"
-              >
-                <Mail className="w-4 h-4" />
-              </a>
-            )}
+            ))}
+
+            <span className="hidden sm:block w-px h-5 bg-white/20" />
+
+            <button
+              type="button"
+              onClick={scrollToTop}
+              aria-label={t.footer.backToTop}
+              className="inline-flex items-center gap-2 text-xs text-white/60 hover:text-white transition-colors cursor-pointer group"
+            >
+              {t.footer.backToTop}
+              <ArrowUp className="w-4 h-4 transition-transform group-hover:-translate-y-1" />
+            </button>
           </div>
-
-          {/* Back to top button */}
-          <button
-            type="button"
-            onClick={scrollToTop}
-            aria-label={t.footer.backToTop}
-            className="group inline-flex items-center gap-2 text-xs font-medium text-[#DCE6F1] hover:text-[#22D3EE] transition-colors cursor-pointer p-2 rounded-lg hover:bg-[#142B4A] active:scale-95"
-          >
-            <span>{t.footer.backToTop}</span>
-            <ArrowUp className="w-4 h-4 transition-transform duration-200 group-hover:-translate-y-0.5 text-[#22D3EE]" />
-          </button>
         </div>
 
-        {/* Copyright notice */}
-        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-[#DCE6F1]/60 gap-2 font-mono">
-          <p>© {currentYear} {profile.name}. {t.footer.rights}</p>
-          <p className="text-[#DCE6F1]/40 hidden sm:block">Surakarta, Indonesia</p>
+        <div className="mt-10 pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-white/40">
+          <p>
+            © {currentYear} {profile.name}. {t.footer.rights}
+          </p>
+          <p className="font-mono tracking-wide">
+            Surakarta, Indonesia
+          </p>
         </div>
+
       </div>
     </footer>
   );

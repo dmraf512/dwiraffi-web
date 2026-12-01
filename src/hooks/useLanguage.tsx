@@ -1,4 +1,4 @@
-import React, { createContext, useContext, useEffect, useState } from 'react';
+﻿import React, { createContext, useContext, useEffect, useState } from 'react';
 import { Language, Translations } from '../types';
 import { translations } from '../data/translations';
 
@@ -68,3 +68,4 @@ export function useLanguage(): LanguageContextType {
   }
   return context;
 }
+

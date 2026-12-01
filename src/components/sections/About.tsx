@@ -1,8 +1,7 @@
-import React from 'react';
+﻿import React from 'react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { profile } from '../../data/profile';
 import { resolveLocalized } from '../../lib/utils';
-import { SectionHeading } from '../ui/SectionHeading';
 import { ScrollReveal } from '../ui/ScrollReveal';
 
 export const About: React.FC = () => {
@@ -12,43 +11,39 @@ export const About: React.FC = () => {
   const passion = resolveLocalized(profile.bio.passion, language);
   const learning = resolveLocalized(profile.bio.learning, language);
 
-  const primaryParagraph = `${intro} ${passion}`;
-  const secondaryParagraph = learning;
-
   return (
     <section
       id="about"
       aria-label="About Me"
-      className="w-full bg-gradient-to-b from-[#F5F7FA] via-[#EDF3FA] to-[#DCE6F1]/50 py-20 sm:py-28 border-t border-[#2456A6]/20 relative overflow-hidden"
+      className="w-full bg-paper py-10 sm:py-14 border-t border-line"
     >
-      {/* Background Decorative Grid Accent */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 pointer-events-none opacity-[0.04]"
-        style={{
-          backgroundImage: `linear-gradient(#2456A6 1px, transparent 1px), linear-gradient(to right, #2456A6 1px, transparent 1px)`,
-          backgroundSize: '40px 40px'
-        }}
-      />
-
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-6xl mx-auto px-6 sm:px-8">
         <ScrollReveal>
-          <SectionHeading
-            index="01"
-            title={t.about.title}
-            subtitle={t.about.subtitle}
-            dark={false}
-          />
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
+            <div className="lg:col-span-4">
+              <span className="font-mono text-xs tracking-[0.18em] uppercase text-muted">
+                About
+              </span>
 
-          {/* Premium Card Surface with Subtle Gradient Accent */}
-          <div className="relative bg-white/90 backdrop-blur-xs rounded-2xl border border-[#DCE6F1] p-8 sm:p-12 shadow-sm max-w-4xl overflow-hidden before:absolute before:top-0 before:left-0 before:right-0 before:h-1 before:bg-gradient-to-r before:from-[#2456A6] before:via-[#3B82F6] before:to-[#22D3EE]">
-            <div className="space-y-6">
-              <p className="text-xl sm:text-2xl font-normal text-[#0B1628] leading-relaxed tracking-tight text-balance">
-                {primaryParagraph}
+              <h2 className="mt-5 font-serif text-4xl sm:text-5xl text-ink leading-tight">
+                {t.about.title}
+              </h2>
+
+              <p className="mt-5 text-sm sm:text-base text-muted leading-relaxed max-w-xs">
+                {t.about.subtitle}
               </p>
-              <p className="text-base sm:text-lg text-[#496783] leading-relaxed font-normal">
-                {secondaryParagraph}
+            </div>
+
+            <div className="lg:col-span-8 lg:pt-9">
+              <p className="text-xl sm:text-2xl lg:text-[28px] text-ink leading-relaxed tracking-tight">
+                {intro} {passion}
               </p>
+
+              <div className="mt-9 pt-7 border-t border-line">
+                <p className="text-base sm:text-lg text-muted leading-[1.9] max-w-2xl">
+                  {learning}
+                </p>
+              </div>
             </div>
           </div>
         </ScrollReveal>
@@ -56,3 +51,5 @@ export const About: React.FC = () => {
     </section>
   );
 };
+
+
