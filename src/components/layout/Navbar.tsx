@@ -4,6 +4,7 @@ import { Menu, X, ArrowUpRight } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { profile } from '../../data/profile';
 import { LanguageSwitcher } from '../ui/LanguageSwitcher';
+import { CommandPalette } from '../ui/CommandPalette';
 
 const sectionIds = [
   'about',
@@ -164,6 +165,7 @@ export const Navbar: React.FC = () => {
         </nav>
 
         <div className="flex items-center gap-4">
+          <CommandPalette />
           <LanguageSwitcher />
 
           <a
@@ -253,3 +255,5 @@ export const Navbar: React.FC = () => {
     </header>
   );
 };
+
+

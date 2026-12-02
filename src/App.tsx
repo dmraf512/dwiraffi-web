@@ -1,4 +1,4 @@
-import React from 'react';
+﻿import React from 'react';
 import { LanguageProvider } from './hooks/useLanguage';
 import { Navbar } from './components/layout/Navbar';
 import { Hero } from './components/sections/Hero';
@@ -37,4 +37,7 @@ export default function App() {
     </LanguageProvider>
   );
 }
+
+
+
 
