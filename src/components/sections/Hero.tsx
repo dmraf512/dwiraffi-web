@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
-import { ArrowDown, ArrowUpRight, Github, Linkedin, MapPin, User, Sparkles } from 'lucide-react';
+import { ArrowDown, Download, Github, Linkedin, MapPin, User, Sparkles } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { profile } from '../../data/profile';
 import { socialLinks } from '../../data/social';
@@ -41,7 +41,7 @@ export const Hero: React.FC = () => {
             </motion.div>
             <motion.div variants={reveal} transition={{ duration: .6 }} className="hero-actions">
               <a href="#projects" className="hero-primary">{t.hero.viewProjects}<ArrowDown size={16} /></a>
-              <a href={profile.cvUrl} target="_blank" rel="noopener noreferrer" className="hero-secondary">{t.hero.downloadCv}<ArrowUpRight size={15} /></a>
+              <a href={`/cv/CV-Dwi-Muhammad-Raffi-${language === 'id' ? 'ID' : 'EN'}.pdf`} download={`CV-Dwi-Muhammad-Raffi-${language === 'id' ? 'ID' : 'EN'}.pdf`} className="hero-secondary">{t.hero.downloadCv}<Download size={15} /></a>
             </motion.div>
             <motion.div variants={reveal} transition={{ duration: .6 }} className="hero-social-row">
               <span className="mono-label">{t.hero.connect}</span>
@@ -52,14 +52,13 @@ export const Hero: React.FC = () => {
             </motion.div>
           </motion.div>
           <motion.div className="hero-visual" initial={{ opacity: 0, y: reduceMotion ? 0 : 24, scale: reduceMotion ? 1 : .97 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ duration: .9, delay: reduceMotion ? 0 : .25, ease: [.22, 1, .36, 1] }}>
-            <div className="portrait-index mono-label">FIG. 01 <span>— PROFILE</span></div>
+            <div className="portrait-index mono-label"><span>— PROFILE</span></div>
             <motion.div className="portrait-frame" animate={reduceMotion ? {} : { y: [0, -8, 0] }} transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut' }}>
               <div className="portrait-image-wrap">
                 {!imgError ? <img src={profile.photo} alt={profile.name} loading="eager" fetchPriority="high" onError={() => setImgError(true)} /> : <div className="portrait-fallback"><User size={62}/><span>{profile.name}</span></div>}
               </div>
-              <div className="portrait-caption"><span>DMR</span><span>INFORMATICS / NETWORKING / AI</span></div>
+              <div className="portrait-caption"><span>DMR</span><span>NETWORKING / AI / DATA SCIENCE </span></div>
             </motion.div>
-            <div className="portrait-stamp"><Sparkles size={14}/><span>Curious<br/>by nature.</span></div>
             <div className="portrait-side-note mono-label">BUILDING WITH INTENTION · 2026</div>
           </motion.div>
         </div>
