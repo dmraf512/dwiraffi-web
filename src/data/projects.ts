@@ -56,7 +56,10 @@ export const projects: Project[] = [
         id: "Menyusun struktur dan relasi data keuangan dengan menjaga konsistensi data, menangani migrasi skema database, serta memastikan aplikasi tetap mudah dikembangkan seiring bertambahnya fitur."
       },
       screenshots: [
-        "/images/projects/velora.jpg"
+        "/images/projects/velora/dashboard.png",
+        "/images/projects/velora/transactions.png",
+        "/images/projects/velora/investments.png",
+        "/images/projects/velora/reports.png"
       ]
     }
   },
@@ -83,16 +86,16 @@ export const projects: Project[] = [
     featured: true,
     details: {
       overview: {
-        en: "A web-based management system developed to organize made-to-order business orders, monitor production progress, and simplify daily operational records.",
-        id: "Sistem manajemen berbasis web untuk mengorganisir pesanan made-to-order, memantau proses produksi, dan menyederhanakan pencatatan operasional harian."
+        en: "A web-based management system developed to support the daily operations of a family-owned food business. It streamlines made-to-order order management, production monitoring, and operational record-keeping through a centralized platform.",
+        id: "Sistem manajemen berbasis web yang dikembangkan untuk mendukung operasional harian usaha kuliner keluarga. Aplikasi ini menyederhanakan pengelolaan pesanan made-to-order, pemantauan produksi, dan pencatatan operasional melalui satu platform terpusat."
       },
       background: {
-        en: "Managing high seasonal demand manually resulted in occasional order mismatches and difficult inventory forecasting for the family food enterprise.",
-        id: "Pengelolaan pesanan skala besar secara manual sering kali menimbulkan selisih pencatatan pesanan dan kesulitan dalam estimasi bahan baku."
+        en: "The family food business previously relied on manual processes to manage customer orders and production records. As order volume increased, this approach created challenges in maintaining accurate records, coordinating production, and estimating raw material requirements.",
+        id: "Operasional usaha kuliner keluarga sebelumnya masih mengandalkan proses manual dalam mengelola pesanan pelanggan dan pencatatan produksi. Seiring meningkatnya jumlah pesanan, cara tersebut menimbulkan tantangan dalam menjaga akurasi pencatatan, mengoordinasikan produksi, dan memperkirakan kebutuhan bahan baku."
       },
       objectives: {
-        en: "To centralize order records, improve production visibility, and establish a foundation for recipe management and cost-of-goods-sold calculations.",
-        id: "Memusatkan pencatatan pesanan, meningkatkan visibilitas proses produksi, serta membangun fondasi untuk pengelolaan resep dan perhitungan harga pokok produksi."
+        en: "To develop a centralized digital solution that helps the family manage customer orders, improve production visibility, and organize daily business operations. The system also establishes a foundation for recipe management and cost-of-goods-sold (COGS) calculations.",
+        id: "Mengembangkan solusi digital terpusat untuk membantu keluarga mengelola pesanan pelanggan, meningkatkan visibilitas proses produksi, dan menata operasional bisnis sehari-hari. Sistem ini juga menjadi fondasi untuk pengelolaan resep dan perhitungan harga pokok produksi (HPP)."
       },
       features: {
         en: [
@@ -109,13 +112,18 @@ export const projects: Project[] = [
         ]
       },
       challenges: {
-        en: "Designing a straightforward user interface that can be operated quickly on mobile devices in a fast-paced kitchen environment.",
-        id: "Merancang antarmuka sederhana yang mudah dioperasikan secara cepat oleh staf produksi di lingkungan dapur yang sibuk."
+        en: "Translating real operational needs into a practical digital system while keeping the interface intuitive and efficient for family members and production staff. The system is designed to simplify everyday tasks without adding unnecessary complexity to existing workflows.",
+        id: "Menerjemahkan kebutuhan operasional nyata menjadi sistem digital yang praktis, dengan tetap menjaga antarmuka agar intuitif dan efisien bagi anggota keluarga maupun staf produksi. Sistem dirancang untuk menyederhanakan pekerjaan sehari-hari tanpa menambah kerumitan pada alur kerja yang sudah berjalan."
       },
       screenshots: [
-        "/images/projects/keripik-bawang.jpg"
-      ]
+      "/images/projects/keripik-bawang/dashboard.png",
+      "/images/projects/keripik-bawang/pesanan.png",
+      "/images/projects/keripik-bawang/bahan-baku.png",
+      "/images/projects/keripik-bawang/laporan.png"
+    ]
     }
   }
 ];
+
+
 

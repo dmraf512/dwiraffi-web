@@ -79,3 +79,61 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
 @keyframes intro-away{to{opacity:0;visibility:hidden;pointer-events:none}}
 @media(max-width:700px){.back-to-top{right:15px;bottom:15px;width:40px;height:40px}}
 @media(prefers-reduced-motion:reduce){.dr-intro{animation:none;opacity:0;visibility:hidden}.dr-intro-track span{animation:none;transform:none}.back-to-top{transition:none}}
+
+
+/* PREMIUM SECTION COLOR SYSTEM - REFINED */
+
+#education { background: #F7F3EA !important; }
+#experience { background: #18232D !important; }
+#projects { background: #FFFFFF !important; }
+#skills { background: #E3EAF4 !important; }
+#certifications { background: #F1E7D8 !important; }
+#achievements { background: #D8E1EC !important; }
+#contact { background: #E9EEF5 !important; }
+
+#education,
+#experience,
+#projects,
+#skills,
+#certifications,
+#achievements,
+#contact {
+    position: relative;
+}
+/* FINAL CERTIFICATIONS & ACHIEVEMENTS */
+
+#certifications {
+  background: #FFFFFF !important;
+}
+
+#achievements {
+  background: #18232D !important;
+  color: #F5F4EF;
+}
+
+#achievements .text-ink {
+  color: #F5F4EF !important;
+}
+
+#achievements .text-muted {
+  color: #AEB9C5 !important;
+}
+
+#achievements .text-\[\#3157C8\] {
+  color: #9CAFE8 !important;
+}
+
+#achievements .border-t,
+#achievements article {
+  border-color: #FFFFFF25 !important;
+}
+
+#achievements article:hover {
+  background: #FFFFFF0A !important;
+  border-left-color: #9CAFE8 !important;
+}
+
+#achievements article a:hover {
+  color: #FFFFFF !important;
+}
+
