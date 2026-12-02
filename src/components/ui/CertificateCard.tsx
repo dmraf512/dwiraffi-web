@@ -1,4 +1,4 @@
-﻿import React, { useState } from 'react';
+import React, { useState } from 'react';
 import { Certification, Language } from '../../types';
 import { resolveLocalized, copyToClipboard } from '../../lib/utils';
 import { useLanguage } from '../../hooks/useLanguage';
@@ -31,10 +31,19 @@ export const CertificateCard: React.FC<CertificateCardProps> = ({
           {certification.issuer}
         </span>
 
-        {certification.issueDate && (
-          <p className="mt-1.5 font-mono text-[11px] text-muted">
-            {certification.issueDate}
-          </p>
+        {(certification.issueDate || certification.expirationDate) && (
+          <div className="mt-1.5 space-y-1">
+            {certification.issueDate && (
+              <p className="font-mono text-[11px] text-muted">
+                {t.certifications.issuedOn}: {certification.issueDate}
+              </p>
+            )}
+            {certification.expirationDate && (
+              <p className="font-mono text-[11px] text-muted">
+                {t.certifications.expiresOn}: {certification.expirationDate}
+              </p>
+            )}
+          </div>
         )}
       </div>
 

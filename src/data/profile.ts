@@ -25,16 +25,16 @@ export const profile: Profile = {
   isOpenToWork: true,
   bio: {
     intro: {
-      en: "I am an Informatics Engineering student at Universitas Muhammadiyah Surakarta with a background in Computer and Network Engineering.",
-      id: "Saya mahasiswa Teknik Informatika di Universitas Muhammadiyah Surakarta dengan latar belakang pendidikan Teknik Komputer dan Jaringan."
+      en: "I am an **Informatics Engineering student at Universitas Muhammadiyah Surakarta**, with an educational background in **Computer and Network Engineering**. My primary interests lie in **computer networking and cybersecurity**, while I also explore artificial intelligence, data science, and software development.",
+      id: "Saya merupakan **mahasiswa Teknik Informatika di Universitas Muhammadiyah Surakarta**, dengan latar belakang pendidikan **Teknik Komputer dan Jaringan**. Minat utama saya berada pada bidang **jaringan komputer dan keamanan siber**, sekaligus mengeksplorasi kecerdasan buatan, sains data, dan pengembangan perangkat lunak."
     },
     passion: {
-      en: "My primary interests are computer networking and cybersecurity. I also explore artificial intelligence, data science, and software development to broaden my technical knowledge.",
-      id: "Minat utama saya adalah jaringan komputer dan keamanan siber. Saya juga mempelajari kecerdasan buatan, sains data, dan pengembangan perangkat lunak untuk memperluas pengetahuan teknis."
+      en: "I continuously develop my technical skills through **independent learning, hands-on experimentation, and practical projects**. I enjoy exploring how technologies work, solving technical problems, and turning theoretical knowledge into practical solutions.",
+      id: "Saya terus mengembangkan kemampuan teknis melalui **pembelajaran mandiri, eksperimen langsung, dan proyek praktis**. Saya senang mengeksplorasi cara kerja teknologi, menyelesaikan permasalahan teknis, dan mengubah pengetahuan teoretis menjadi solusi praktis."
     },
     learning: {
-      en: "I develop my skills through independent learning, hands-on experimentation, and practical projects. I enjoy understanding how technologies work and applying that knowledge to build useful solutions.",
-      id: "Saya mengembangkan kemampuan melalui pembelajaran mandiri, eksperimen langsung, dan proyek praktis. Saya senang memahami cara kerja teknologi dan menerapkan pengetahuan tersebut untuk membangun solusi yang bermanfaat."
+      en: "I aspire to grow as an IT professional, with a particular focus on **network engineering and cybersecurity**. I welcome new challenges, collaborative opportunities, and experiences that allow me to expand my knowledge and contribute to meaningful projects.",
+      id: "Saya bercita-cita berkembang sebagai profesional IT, dengan fokus khusus pada **network engineering dan cybersecurity**. Saya terbuka terhadap tantangan baru, kesempatan berkolaborasi, dan pengalaman yang dapat memperluas pengetahuan serta memberikan kontribusi melalui proyek yang bermakna."
     }
   }
 };

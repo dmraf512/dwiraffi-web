@@ -1,12 +1,5 @@
 ﻿import { SkillCategory } from '../types';
 
-/**
- * ============================================================================
- * SKILLS & TECHNICAL COMPETENCIES
- * ============================================================================
- * Organized into 5 distinct categories based on verified curriculum,
- * project implementations, and professional certifications.
- */
 export const skillCategories: SkillCategory[] = [
   {
     id: "networking-infra",
@@ -61,7 +54,12 @@ export const skillCategories: SkillCategory[] = [
       "Deep Learning",
       "Data Analysis",
       "Python for AI",
-      "Neural Networks"
+      "Neural Networks",
+      "Generative AI",
+      "Google Gemini",
+      "Prompt Engineering",
+      "Responsible AI",
+      "AI Literacy"
     ]
   },
   {
@@ -80,4 +78,3 @@ export const skillCategories: SkillCategory[] = [
     ]
   }
 ];
-

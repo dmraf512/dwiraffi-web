@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+﻿import React, { useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { ArrowDown, Download, Github, Linkedin, MapPin, User, Sparkles } from 'lucide-react';
 import { useLanguage } from '../../hooks/useLanguage';
@@ -24,7 +24,6 @@ export const Hero: React.FC = () => {
       <div className="hero-inner relative z-10 mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="hero-topline">
           <span className="mono-label"><span className="live-dot" /> Portfolio / 2026</span>
-          <span className="mono-label hidden sm:block">Surakarta, Indonesia&nbsp; — &nbsp;07°34′S 110°49′E</span>
         </div>
         <div className="hero-layout">
           <motion.div className="hero-copy" initial="hidden" animate="visible" variants={{ hidden: {}, visible: { transition: { staggerChildren: reduceMotion ? 0 : .1, delayChildren: reduceMotion ? 0 : .15 } } }}>
@@ -48,11 +47,10 @@ export const Hero: React.FC = () => {
               {socialLinks.github && <a href={socialLinks.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub"><Github size={17}/></a>}
               {socialLinks.linkedin && <a href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><Linkedin size={17}/></a>}
               <span className="hero-social-rule" />
-              <span className="mono-label">01 — 09</span>
             </motion.div>
           </motion.div>
           <motion.div className="hero-visual" initial={{ opacity: 0, y: reduceMotion ? 0 : 24, scale: reduceMotion ? 1 : .97 }} animate={{ opacity: 1, y: 0, scale: 1 }} transition={{ duration: .9, delay: reduceMotion ? 0 : .25, ease: [.22, 1, .36, 1] }}>
-            <div className="portrait-index mono-label"><span>— PROFILE</span></div>
+            <div className="portrait-index mono-label"><span>PROFILE</span></div>
             <motion.div className="portrait-frame" animate={reduceMotion ? {} : { y: [0, -8, 0] }} transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut' }}>
               <div className="portrait-image-wrap">
                 {!imgError ? <img src={profile.photo} alt={profile.name} loading="eager" fetchPriority="high" onError={() => setImgError(true)} /> : <div className="portrait-fallback"><User size={62}/><span>{profile.name}</span></div>}
@@ -67,3 +65,4 @@ export const Hero: React.FC = () => {
     </section>
   );
 };
+

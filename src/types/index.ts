@@ -1,4 +1,4 @@
-﻿export type Language = 'en' | 'id';
+export type Language = 'en' | 'id';
 
 export interface LocalizedString {
   en: string;
@@ -90,6 +90,7 @@ export interface Certification {
   name: string;
   issuer: string;
   issueDate: string;
+  expirationDate?: string;
   credentialId?: string;
   verificationUrl?: string;
   certificateImage?: string;

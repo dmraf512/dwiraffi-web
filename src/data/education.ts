@@ -11,8 +11,8 @@ export const educationList: Education[] = [
     id: "edu-ums",
     institution: "Universitas Muhammadiyah Surakarta",
     degree: {
-      en: "Bachelor of Computer Science (S.Kom.) Candidate",
-      id: "Sarjana Komputer (S.Kom.) - Sedang Berjalan"
+      en: "Bachelor's Degree (In Progress)",
+      id: "Program Sarjana (S1) - Sedang Berjalan"
     },
     major: {
       en: "Informatics Engineering",

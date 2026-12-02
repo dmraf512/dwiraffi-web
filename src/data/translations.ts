@@ -1,4 +1,4 @@
-﻿import { Translations } from '../types';
+import { Translations } from '../types';
 
 /**
  * ============================================================================
@@ -71,6 +71,7 @@ export const translations: Record<'en' | 'id', Translations> = {
       verifyCredential: "Verify Credential",
       credentialIdLabel: "Credential ID",
       issuedOn: "Issued",
+      expiresOn: "Expires",
       viewCertificate: "View Certificate",
       copyCredentialId: "Copy Credential ID"
     },
@@ -171,6 +172,7 @@ export const translations: Record<'en' | 'id', Translations> = {
       verifyCredential: "Verifikasi Kredensial",
       credentialIdLabel: "ID Kredensial",
       issuedOn: "Diterbitkan",
+      expiresOn: "Kedaluwarsa",
       viewCertificate: "Lihat Sertifikat",
       copyCredentialId: "Salin ID Kredensial"
     },

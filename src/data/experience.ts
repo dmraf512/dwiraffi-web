@@ -7,7 +7,7 @@ export const experiences: Experience[] = [
       en: "IT Support Intern",
       id: "Magang IT Support"
     },
-    organization: "SMK Bhakti Persada",
+    organization: "CV Richan Cybershield Solution",
     employmentType: {
       en: "Internship",
       id: "Praktik Kerja Lapangan (PKL)"

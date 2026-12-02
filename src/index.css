@@ -137,3 +137,126 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
   color: #FFFFFF !important;
 }
 
+
+/* About — refined editorial typography */
+.about-body {
+  max-width: 720px;
+}
+
+.about-lead {
+  max-width: 700px;
+  color: #26313D;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(21px, 2.1vw, 27px);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.035em;
+}
+
+.about-description {
+  max-width: 680px;
+  margin: 25px 0 0;
+  color: #687482;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(15px, 1.25vw, 17px);
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: -0.01em;
+}
+
+.about-lead strong,
+.about-description strong,
+.about-footnote p strong {
+  color: #26313D;
+  font-weight: 650;
+}
+
+.about-footnote {
+  margin-top: 34px;
+  padding-top: 25px;
+}
+
+.about-footnote p {
+  max-width: 600px;
+  color: #687482;
+  font-family: "DM Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.9;
+}
+
+.about-footnote p strong {
+  color: #3157C8;
+  font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .about-lead {
+    font-size: 22px;
+    line-height: 1.65;
+  }
+
+  .about-description {
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .about-footnote {
+    margin-top: 27px;
+    padding-top: 22px;
+  }
+
+  .about-footnote p {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+}
+
+/* About — three-paragraph editorial layout */
+.about-body {
+  max-width: 720px;
+}
+
+.about-lead {
+  max-width: 700px;
+  color: #26313D;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(21px, 2.1vw, 26px);
+  font-weight: 400;
+  line-height: 1.65;
+  letter-spacing: -0.035em;
+}
+
+.about-description,
+.about-career {
+  max-width: 680px;
+  margin: 25px 0 0;
+  color: #687482;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(15px, 1.25vw, 17px);
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: -0.01em;
+}
+
+.about-lead strong,
+.about-description strong,
+.about-career strong {
+  color: #26313D;
+  font-weight: 650;
+}
+
+@media (max-width: 700px) {
+  .about-lead {
+    font-size: 22px;
+    line-height: 1.65;
+  }
+
+  .about-description,
+  .about-career {
+    margin-top: 20px;
+    font-size: 15px;
+    line-height: 1.85;
+  }
+}
