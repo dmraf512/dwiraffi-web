@@ -1,5 +1,5 @@
-# robots.txt for Dwi Muhammad Raffi Portfolio
+﻿# robots.txt for Dwi Muhammad Raffi Portfolio
 User-agent: *
 Allow: /
 
-Sitemap: /sitemap.xml
+Sitemap: https://dwimraffi.my.id/sitemap.xml
