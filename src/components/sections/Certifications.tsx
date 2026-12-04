@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React, { useState } from 'react';
 import { useLanguage } from '../../hooks/useLanguage';
 import { certifications } from '../../data/certifications';
 import { ScrollReveal } from '../ui/ScrollReveal';
@@ -6,6 +6,7 @@ import { CertificateCard } from '../ui/CertificateCard';
 
 export const Certifications: React.FC = () => {
   const { language, t } = useLanguage();
+  const [selectedCertificate, setSelectedCertificate] = useState<string | null>(null);
 
   return (
     <section
@@ -40,6 +41,10 @@ export const Certifications: React.FC = () => {
               <CertificateCard
                 certification={cert}
                 lang={language}
+                isSelected={selectedCertificate === cert.id}
+                onTogglePreview={() =>
+                  setSelectedCertificate(current => current === cert.id ? null : cert.id)
+                }
               />
             </ScrollReveal>
           ))}
@@ -48,8 +53,3 @@ export const Certifications: React.FC = () => {
     </section>
   );
 };
-
-
-
-
-

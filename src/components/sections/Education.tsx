@@ -16,7 +16,7 @@ const educationReveal = {
     opacity: 1, y: 0, rotate: 0, filter: 'blur(0px)',
     transition: {
       duration: 0.75, delay: index * 0.13,
-      ease: [0.22, 1, 0.36, 1],
+      ease: [0.22, 1, 0.36, 1] as const,
     },
   }),
 };
@@ -61,7 +61,7 @@ export const Education: React.FC = () => {
                   initial={reduceMotion ? false : { scaleX: 0 }}
                   whileInView={{ scaleX: 1 }}
                   viewport={{ once: true, amount: 0.4 }}
-                  transition={{ duration: 0.9, delay: idx * 0.13 + 0.2, ease: [0.22, 1, 0.36, 1] }}
+                  transition={{ duration: 0.9, delay: idx * 0.13 + 0.2, ease: [0.22, 1, 0.36, 1] as const }}
                 />
                 <div className="education-card-top">
                   <motion.span

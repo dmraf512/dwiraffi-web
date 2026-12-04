@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700;750;800&family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
 @import "tailwindcss";
 
 @theme {
@@ -26,7 +26,7 @@
 .education-heading{display:grid;grid-template-columns:1fr .65fr;align-items:end;gap:10%;padding:58px 0 48px}.education-heading>p{max-width:420px;margin:0 0 6px;color:#777A7D;font-size:14px;line-height:1.9}.education-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.education-card{position:relative;display:flex;flex-direction:column;min-height:330px;padding:25px 27px 20px;border:1px solid #D6D8D5;background:#F9F8F4;transition:transform .25s,border-color .25s,box-shadow .25s}.education-card:hover{transform:translateY(-5px);border-color:#9BADE0;box-shadow:0 18px 45px #1b2c4210}.education-card-top,.education-card-bottom{display:flex;justify-content:space-between;align-items:center;color:#8B8F91;font:500 9px "IBM Plex Mono",monospace;letter-spacing:.13em}.education-card-top svg{color:#3157C8}.education-date{margin:32px 0 10px;color:#3157C8;font:500 10px "IBM Plex Mono",monospace}.education-card h3{margin:0;color:#191B1D;font-size:22px;letter-spacing:-.04em}.education-degree{margin:9px 0 0;color:#555B60;font-size:13px}.education-degree span{color:#3157C8}.education-location{margin:7px 0 0;color:#888D90;font-size:11px}.education-description{margin:17px 0 0;color:#777A7D;font-size:12px;line-height:1.8}.education-card ul{display:grid;gap:6px;margin:14px 0 24px;padding-left:16px;color:#60666A;font-size:11px;line-height:1.65}.education-card li::marker{color:#3157C8}.education-card-bottom{margin-top:auto;padding-top:15px;border-top:1px solid #DADBD7}.education-card-bottom svg{color:#3157C8}
 
 /* Skills */
-#skills{background:#EAECEB!important}#skills .max-w-6xl{max-width:1180px}#skills h2{letter-spacing:-.04em}#skills .grid.grid-cols-1.lg\:grid-cols-12{border:1px solid #D0D5D5;background:#F7F8F6;box-shadow:14px 14px 0 #DDE1DF}#skills .lg\:col-span-5{background:#E3E7E6}#skills button[aria-pressed=true]{background:#F7F8F6!important}#skills button[aria-pressed=true]::after{content:"ACTIVE";margin-left:auto;color:#3157C8;font:9px "IBM Plex Mono",monospace;letter-spacing:.12em}#skills .lg\:col-span-7{background:#F7F8F6}#skills .grid.grid-cols-1.sm\:grid-cols-2.gap-3>div{border-radius:2px;background:white!important;box-shadow:0 3px 12px #17212a08}
+#skills{background:#EAECEB!important}#skills .max-w-6xl{max-width:1180px}#skills h2{letter-spacing:-.04em}#skills .grid.grid-cols-1.lg\:grid-cols-12{border:1px solid #D0D5D5;background:#F7F8F6;box-shadow:14px 14px 0 #DDE1DF}#skills .lg\:col-span-5{background:#E3E7E6}#skills button[aria-pressed=true]{background:#F7F8F6!important}#skills button[aria-pressed=true]::after{content:"ACTIVE";margin-left:8px;color:#3157C8;font:9px "IBM Plex Mono",monospace;letter-spacing:.12em}#skills .lg\:col-span-7{background:#F7F8F6}#skills .grid.grid-cols-1.sm\:grid-cols-2.gap-3>div{border-radius:2px;background:white!important;box-shadow:0 3px 12px #17212a08}
 
 /* Projects */
 .projects-section{background:#F5F4EF}.projects-section .section-shell{padding-block:112px}.projects-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;padding:58px 0 55px}.projects-heading>div:first-child{max-width:600px}.projects-heading h2{color:#191B1D}.projects-heading p:last-child{max-width:500px;margin:17px 0 0;color:#777A7D;font-size:14px;line-height:1.8}.project-filter{display:flex;align-items:center;gap:5px;padding:5px;border:1px solid #D6D8D5;background:#ECEDE9}.project-filter button{padding:10px 13px;border:0;background:transparent;color:#73797C;font-size:11px;cursor:pointer}.project-filter button.active{background:#191F26;color:white;box-shadow:0 3px 9px #10182020}.projects-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:70px 48px;align-items:start}.project-card{min-width:0}.project-card-offset{margin-top:68px}.project-artwork{position:relative;display:block;width:100%;padding:12px;border:1px solid #D6D8D5;background:#E9EBE8;text-align:left;cursor:pointer;overflow:hidden}.project-artwork-top{position:relative;z-index:2;display:flex;justify-content:space-between;gap:12px;padding:2px 2px 12px;color:#747B7E;font:500 9px "IBM Plex Mono",monospace;letter-spacing:.12em}.project-image-wrap{position:relative;aspect-ratio:16/10;overflow:hidden;background:#CBD0D0}.project-image-wrap img{width:100%;height:100%;object-fit:cover}.project-image-fallback{height:100%;display:grid;place-content:center;justify-items:center;gap:12px;color:#52616b}.project-image-fallback span{font:10px "IBM Plex Mono",monospace}.project-open{position:absolute;right:25px;bottom:25px;display:grid;place-items:center;width:46px;height:46px;background:#F5F4EF;color:#191B1D;opacity:0;transform:translateY(8px);transition:.25s}.project-artwork:hover .project-open,.project-artwork:focus-visible .project-open{opacity:1;transform:translateY(0)}.project-artwork-caption{display:block;padding:12px 2px 1px;color:#3157C8;font:500 9px "IBM Plex Mono",monospace;letter-spacing:.13em}.project-info{padding:21px 3px 0}.project-info-kicker,.project-info-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px}.project-info-kicker{color:#81888B;font:500 9px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.project-title-row{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:12px}.project-title-row button:first-child{padding:0;border:0;background:none;text-align:left;cursor:pointer}.project-title-row h3{margin:0;color:#191B1D;font:400 clamp(27px,3vw,38px)/1.1 "DM Serif Display",serif;letter-spacing:-.025em;transition:color .2s}.project-title-row button:hover h3{color:#3157C8}.project-arrow{display:grid;place-items:center;flex:none;width:38px;height:38px;border:1px solid #D6D8D5;background:transparent;color:#3157C8;cursor:pointer}.project-arrow:hover{background:#3157C8;color:white;border-color:#3157C8}.project-description{max-width:570px;margin:13px 0 0;color:#777A7D;font-size:13px;line-height:1.85}.project-tech{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px}.project-tech span{padding:6px 8px;border:1px solid #D6D8D5;color:#5C6468;font:9px "IBM Plex Mono",monospace}.project-info-bottom{margin-top:21px;padding-top:13px;border-top:1px solid #D6D8D5;color:#858B8D;font:9px "IBM Plex Mono",monospace;letter-spacing:.08em;text-transform:uppercase}.project-info-bottom a{display:inline-flex;align-items:center;gap:7px;color:#3157C8;text-decoration:none}.projects-bottom-note{display:flex;align-items:center;justify-content:space-between;margin-top:82px;padding:18px 0;border-top:1px solid #D6D8D5;border-bottom:1px solid #D6D8D5;color:#858B8D;font:500 9px "IBM Plex Mono",monospace;letter-spacing:.15em}.projects-bottom-note svg{color:#3157C8}
@@ -35,7 +35,7 @@
 #certifications,#achievements{background:#EAECEB!important}#certifications .max-w-6xl,#achievements .max-w-6xl{max-width:1180px}#certifications .grid.grid-cols-1.lg\:grid-cols-12,#achievements .grid.grid-cols-1.lg\:grid-cols-12{align-items:end}#certifications h2,#achievements h2{font-size:clamp(42px,5vw,64px)}#certifications .border-t,#achievements .border-t{border-color:#C9D0D0}#certifications article,#achievements article{transition:background .2s;padding-inline:16px}#certifications article:hover,#achievements article:hover{background:#F5F6F3}#certifications article h3,#achievements article h3{letter-spacing:-.025em}
 
 /* Contact */
-#contact{background:#F5F4EF!important}#contact .bg-dark{background:#18232D!important;position:relative;overflow:hidden}#contact .bg-dark:after{content:"";position:absolute;width:330px;height:330px;right:-150px;bottom:-160px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05;pointer-events:none}#contact .bg-dark>*{position:relative;z-index:1}#contact h2{letter-spacing:-.045em}#contact .bg-dark a:hover{padding-left:7px}
+#contact{background:#F5F4EF!important}#contact .bg-dark{background:#18232D!important;position:relative;overflow:hidden}#contact .bg-dark:after{content:"";position:absolute;width:330px;height:330px;right:-150px;bottom:-160px;border:1px solid #ffffff20;border-radius:50%;box-shadow:0 0 0 35px #ffffff08,0 0 0 70px #ffffff05;pointer-events:none}#contact .bg-dark>*:not(.contact-card-glow){position:relative;z-index:1}#contact h2{letter-spacing:-.045em}#contact .bg-dark a:hover{padding-left:7px}
 
 /* Navbar / footer */
 header{transition:background .25s,box-shadow .25s}header .max-w-7xl{height:76px}header nav a{font-size:11px!important;letter-spacing:.01em}header .rounded-full{border-radius:3px!important}footer{background:#111820!important}footer .rounded-full{border-radius:3px!important}
@@ -44,7 +44,7 @@ header{transition:background .25s,box-shadow .25s}header .max-w-7xl{height:76px}
 @media(max-width:700px){.section-shell,.wide-shell{width:calc(100% - 40px);padding-block:76px}.section-eyebrow{font-size:8px}.hero-editorial{padding-top:76px;min-height:auto}.hero-inner{padding-top:18px}.hero-topline .mono-label{font-size:8px}.hero-layout{grid-template-columns:1fr;gap:38px;padding:57px 0 48px}.hero-copy{order:1}.hero-greeting{margin-top:29px}.hero-name{font-size:clamp(54px,14vw,82px)}.hero-intro{margin-top:25px}.hero-description{font-size:13px}.hero-meta{gap:13px}.hero-actions{gap:20px}.hero-social-row{margin-top:39px}.hero-visual{order:2;justify-self:center;width:min(82%,350px);padding-right:13px}.portrait-image-wrap{height:390px}.portrait-stamp{right:-20px;bottom:60px}.portrait-side-note{right:-15px}.hero-bottomline{padding-bottom:18px}.about-layout,.experience-heading,.education-heading{grid-template-columns:1fr;gap:28px;padding:45px 0 38px}.about-layout{gap:35px}.about-heading h2{max-width:100%}.about-subtitle{max-width:420px}.about-lead{font-size:23px}.about-footnote{margin-top:28px}.about-index-row{justify-content:flex-start}.about-index-row span{margin-right:12px}.experience-heading>p,.education-heading>p{max-width:520px}.experience-card{grid-template-columns:55px 1fr;padding:20px 17px;gap:13px}.experience-card-title h3{font-size:17px}.education-grid{grid-template-columns:1fr}.education-card{min-height:0;padding:22px}.projects-heading{display:block;padding:44px 0 35px}.projects-heading h2{font-size:48px}.project-filter{width:max-content;max-width:100%;margin-top:26px}.project-filter button{padding:9px 10px;font-size:10px}.projects-grid{grid-template-columns:1fr;gap:45px}.project-card-offset{margin-top:0}.project-artwork{padding:8px}.project-info{padding-top:16px}.project-title-row h3{font-size:31px}.project-open{opacity:1;transform:none;width:38px;height:38px;right:17px;bottom:20px}.projects-bottom-note{margin-top:50px;font-size:8px}#certifications .grid.grid-cols-1.lg\:grid-cols-12,#achievements .grid.grid-cols-1.lg\:grid-cols-12{gap:20px}#certifications article,#achievements article{padding-inline:0}#contact .grid.grid-cols-1.lg\:grid-cols-12{gap:32px}#contact h2{font-size:48px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
-/* Signature polish — preserve the existing redesign, add a clearer personal identity */
+/* Signature polish â€” preserve the existing redesign, add a clearer personal identity */
 .hero-editorial{isolation:isolate;background:radial-gradient(ellipse at 78% 42%,#3157c82b 0%,transparent 34%),linear-gradient(112deg,#101820 0%,#151f2a 58%,#111820 100%)}
 .hero-editorial:after{content:"";position:absolute;z-index:-1;left:-190px;bottom:-330px;width:560px;height:560px;border:1px solid #9cafe81c;border-radius:50%;box-shadow:0 0 0 42px #9cafe808,0 0 0 84px #9cafe805;pointer-events:none}
 .hero-name{max-width:850px;text-wrap:balance}.hero-name em{text-shadow:0 12px 48px #3157c84a}.hero-kicker{width:max-content;max-width:100%;padding:8px 12px;border:1px solid #9cafe82c;background:#9cafe80a}.portrait-frame{box-shadow:22px 22px 0 -10px #3157C8,0 28px 80px #0004}.portrait-image-wrap img{transition:transform .8s cubic-bezier(.2,.75,.25,1),filter .8s}.portrait-frame:hover .portrait-image-wrap img{transform:scale(1.035);filter:saturate(.95) contrast(1.04)}
@@ -138,7 +138,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
 }
 
 
-/* About — refined editorial typography */
+/* About â€” refined editorial typography */
 .about-body {
   max-width: 720px;
 }
@@ -213,7 +213,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
   }
 }
 
-/* About — three-paragraph editorial layout */
+/* About â€” three-paragraph editorial layout */
 .about-body {
   max-width: 720px;
 }
@@ -286,7 +286,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
 @media(max-width:640px){.command-trigger span,.command-trigger kbd{display:none}.command-trigger{padding:9px}.command-backdrop{padding:12vh 12px 20px}.command-footer{gap:10px;font-size:9px}}
 @media(prefers-reduced-motion:reduce){.command-trigger,.command-item{transition:none}}
 
-/* Cinematic motion — Hero & Projects */
+/* Cinematic motion â€” Hero & Projects */
 .hero-orbit-one {
   animation: orbit-drift-one 28s ease-in-out infinite alternate;
 }
@@ -376,7 +376,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
   }
 }
 
-/* About — interactive editorial motion */
+/* About â€” interactive editorial motion */
 .about-title-mask{overflow:hidden;padding-bottom:5px}
 .about-heading h2{will-change:transform}
 .about-connect-link{display:inline-flex;align-items:center;gap:7px;transition:color .25s}
@@ -391,7 +391,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
   .about-highlight:after{transition:none}
   .about-index-row span{transition:none}
 }
-/* Experience — animated timeline */
+/* Experience â€” animated timeline */
 .experience-timeline{position:relative}
 .experience-timeline-line{position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,#9CAFE8,#3157C8,#9CAFE8);transform-origin:top;opacity:.55;pointer-events:none}
 .experience-card-animated{z-index:1;backdrop-filter:blur(8px);will-change:transform,opacity}
@@ -416,7 +416,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
   .experience-card-animated{will-change:auto}
   .experience-card-animated:before,.experience-card-title>svg,.experience-tech span{transition:none}
 }
-/* Education — animated academic cards */
+/* Education â€” animated academic cards */
 .education-card{isolation:isolate;will-change:transform,opacity;transition:border-color .3s,box-shadow .3s,background .3s}
 .education-card:after{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(circle at 90% 8%,#3157c812,transparent 42%);opacity:0;transition:opacity .35s;pointer-events:none}
 .education-card:hover:after{opacity:1}
@@ -431,7 +431,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
 .education-card ul li:hover{transform:translateX(4px);color:#3157C8}
 @media(max-width:700px){.education-card{transform:none!important}.education-card:after{background:radial-gradient(circle at 100% 0%,#3157c810,transparent 45%)}}
 @media(prefers-reduced-motion:reduce){.education-card,.education-card:after,.education-card-top svg,.education-card-bottom svg,.education-card ul li{transition:none!important}}
-/* Skills — interactive expertise workspace */
+/* Skills â€” interactive expertise workspace */
 .skills-editorial{position:relative;isolation:isolate;overflow:hidden}
 .skills-editorial:before{content:"";position:absolute;z-index:-1;right:-180px;top:90px;width:420px;height:420px;border:1px solid #3157c80c;border-radius:50%;box-shadow:0 0 0 45px #3157c806,0 0 0 90px #3157c804;pointer-events:none}
 .skills-workspace{position:relative}
@@ -450,7 +450,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
 .skills-progress-track{position:relative}
 @media(max-width:700px){.skills-editorial:before{right:-280px;top:160px}.skills-item{min-height:52px}}
 @media(prefers-reduced-motion:reduce){.skills-category:after,.skills-item:after,.skills-item-index,.skills-item-dot{transition:none!important}}
-/* Certifications — credential motion */
+/* Certifications â€” credential motion */
 .certificate-card{isolation:isolate;will-change:transform,opacity}
 .certificate-scan{position:absolute;left:0;bottom:-1px;width:0;height:2px;background:linear-gradient(90deg,#3157C8,#9CAFE8);transition:width .45s cubic-bezier(.22,1,.36,1);pointer-events:none}
 .certificate-card:hover .certificate-scan{width:100%}
@@ -460,7 +460,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
 .certificate-action{transition:color .2s,transform .2s}
 .certificate-action:hover{transform:translateY(-1px)}
 @media(prefers-reduced-motion:reduce){.certificate-card,.certificate-scan,.certificate-issuer,.certificate-action{transition:none!important}}
-/* Achievements — editorial recognition motion */
+/* Achievements â€” editorial recognition motion */
 .achievement-list {
   position: relative;
 }
@@ -557,7 +557,7 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
     transition: none !important;
   }
 }
-/* Contact — interactive closing experience */
+/* Contact â€” interactive closing experience */
 .contact-headline {
   text-wrap: balance;
 }
@@ -625,5 +625,126 @@ header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}header nav 
   .contact-card-glow,
   .contact-social-link {
     transition: none !important;
+  }
+}
+
+
+/* Keep LET'S BUILD anchored to the top-right of contact card */
+#contact .contact-social-card::before {
+  position: absolute !important;
+  top: 22px !important;
+  right: 24px !important;
+  left: auto !important;
+  text-align: right;
+  z-index: 0 !important;
+  pointer-events: none;
+}
+
+
+
+
+
+/* Desktop: sedikit kecilkan LET'S BUILD */
+@media (min-width: 1024px) {
+  #contact .bg-dark:before {
+    font-size: 68px !important;
+  }
+}
+
+
+
+
+
+/* Desktop: sedikit kecilkan LET'S BUILD */
+@media (min-width: 1024px) {
+  #contact .bg-dark:before {
+    font-size: 69px !important;
+  }
+}
+
+
+
+/* Desktop: naikkan LET'S BUILD sedikit */
+@media (min-width: 1024px) {
+  #contact .bg-dark:before {
+    top: 15px !important;
+  }
+}
+
+/* Interactive portrait: project-style 3D tilt and shine */
+.portrait-frame {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
+.portrait-frame::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  inset: 10px;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    #ffffff35 48%,
+    transparent 70%
+  );
+  transform: translateX(-110%);
+  transition: opacity .3s;
+}
+
+.portrait-frame:hover::before {
+  opacity: 1;
+  animation: project-shine .9s ease forwards;
+}
+
+@media (max-width: 700px) {
+  .portrait-frame::before {
+    display: none;
+  }
+
+  .portrait-frame {
+    will-change: auto;
+  }
+}
+
+
+/* Fix portrait shine: clip strictly inside the photo */
+.portrait-frame::before {
+  display: none !important;
+  content: none !important;
+}
+
+.portrait-image-wrap {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.portrait-image-wrap::after {
+  content: "";
+  position: absolute;
+  z-index: 5;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 25%,
+    #ffffff35 48%,
+    transparent 70%
+  );
+  transform: translateX(-110%);
+}
+
+.portrait-frame:hover .portrait-image-wrap::after {
+  opacity: 1;
+  animation: project-shine .9s ease forwards;
+}
+
+@media (max-width: 700px) {
+  .portrait-image-wrap::after {
+    display: none;
   }
 }

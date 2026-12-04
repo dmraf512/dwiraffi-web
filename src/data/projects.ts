@@ -18,7 +18,7 @@ export const projects: Project[] = [
       en: "In Active Development",
       id: "Dalam Pengembangan Aktif"
     },
-    thumbnail: "/images/projects/velora.jpg",
+    thumbnail: "/images/projects/velora.webp",
     githubUrl: "https://github.com/dmraf512/Velora",
     demoUrl: undefined,
     featured: true,
@@ -80,7 +80,7 @@ export const projects: Project[] = [
       en: "In Active Development",
       id: "Dalam Pengembangan Aktif"
     },
-    thumbnail: "/images/projects/keripik-bawang.jpg",
+    thumbnail: "/images/projects/keripik-bawang.webp",
     githubUrl: "https://github.com/dwiraffi",
     demoUrl: undefined,
     featured: true,

@@ -20,7 +20,7 @@ export const profile: Profile = {
     id: "Surakarta, Indonesia"
   },
   email: "dwiraffi0513@gmail.com",
-  photo: "/images/profile.jpg",
+  photo: "/images/profile.webp",
   cvUrl: "/cv/resume.pdf",
   isOpenToWork: true,
   bio: {

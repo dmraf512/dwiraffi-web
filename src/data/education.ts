@@ -1,4 +1,4 @@
-﻿import { Education } from '../types';
+import { Education } from '../types';
 
 /**
  * ============================================================================
@@ -78,4 +78,3 @@ export const educationList: Education[] = [
     }
   }
 ];
-

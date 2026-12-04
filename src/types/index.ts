@@ -94,6 +94,7 @@ export interface Certification {
   credentialId?: string;
   verificationUrl?: string;
   certificateImage?: string;
+  certificatePdf?: string;
   description: LocalizedString;
 }
 
@@ -182,6 +183,7 @@ export interface Translations {
     verifyCredential: string;
     credentialIdLabel: string;
     issuedOn: string;
+    expiresOn: string;
     viewCertificate: string;
     copyCredentialId: string;
   };
@@ -219,4 +221,3 @@ export interface Translations {
     indonesian: string;
   };
 }
-

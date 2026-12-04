@@ -3,6 +3,7 @@ import { Certification } from '../types';
 export const certifications: Certification[] = [
   {
     id: "hcia-ai",
+    certificatePdf: "/certificates/hcia-ai.pdf",
     name: "Huawei HCIA-AI",
     issuer: "Huawei",
     issueDate: "August 2026",
@@ -16,6 +17,7 @@ export const certifications: Certification[] = [
   },
   {
     id: "gemini-certified-student",
+    certificatePdf: "/certificates/gemini-certified.pdf",
     name: "Gemini Certified Student - University",
     issuer: "Google for Education",
     issueDate: "September 2026",
@@ -29,6 +31,7 @@ export const certifications: Certification[] = [
   },
   {
     id: "Mastery in Deep Learning - Nasional",
+    certificatePdf: "/certificates/mastery-deep-learning.pdf",
     name: "Mastery in Deep Learning - Nasional",
     issuer: "Digital Talent Scholarship",
     issueDate: "September 2026",
@@ -41,9 +44,11 @@ export const certifications: Certification[] = [
   },
   {
     id: "fundamental-deep-learning",
+    certificatePdf: "/certificates/fundamental-deep-learning.pdf",
     name: "Fundamental Deep Learning",
     issuer: "Dicoding Academy",
-    issueDate: "Juny 2026",
+    issueDate: "June 2026",
+    expirationDate: "June 2029",
     credentialId: "2VX303KEQXYQ",
     verificationUrl: "https://www.dicoding.com/certificates/2VX303KEQXYQ",
     description: {
